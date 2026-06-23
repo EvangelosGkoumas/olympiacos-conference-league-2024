@@ -1,0 +1,20 @@
+match_id,competition,stage,stage_order,match_date,manager,opponent,opponent_country,venue,ol_gf,ol_ga,result,scorers
+1,UEFA Europa League,Third qualifying round,0,2023-08-10,Martínez,Genk,Belgium,Home,1,0,W,Fortounis 1'
+2,UEFA Europa League,Third qualifying round,0,2023-08-17,Martínez,Genk,Belgium,Away,1,1,D,Alexandropoulos 90'
+3,UEFA Europa League,Play-off round,1,2023-08-24,Martínez,Čukarički,Serbia,Home,3,1,W,El Kaabi 3'; El Kaabi 40'; Fortounis 16'
+4,UEFA Europa League,Play-off round,1,2023-08-31,Martínez,Čukarički,Serbia,Away,3,0,W,Masouras 34'; Biel 45'; Retsos 53'
+5,UEFA Europa League,Group stage,2,2023-09-21,Martínez,SC Freiburg,Germany,Home,2,3,L,El Kaabi 40'; El Kaabi 74'
+6,UEFA Europa League,Group stage,2,2023-10-05,Martínez,TSC,Serbia,Away,2,2,D,Masouras 16'; Podence 57'
+7,UEFA Europa League,Group stage,2,2023-10-26,Martínez,West Ham United,England,Home,2,1,W,Fortounis 33'; Rodinei 45'
+8,UEFA Europa League,Group stage,2,2023-11-09,Martínez,West Ham United,England,Away,0,1,L,
+9,UEFA Europa League,Group stage,2,2023-11-30,Martínez,SC Freiburg,Germany,Away,0,5,L,
+10,UEFA Europa League,Group stage,2,2023-12-14,Carvalhal,TSC,Serbia,Home,5,2,W,El Kaabi 21'; Podence 40'; Podence 42'; Ilić 46'; El-Arabi 68'
+11,UEFA Europa Conference League,Knockout round play-offs,3,2024-02-15,Mendílibar,Ferencváros,Hungary,Home,1,0,W,El Kaabi 83'
+12,UEFA Europa Conference League,Knockout round play-offs,3,2024-02-22,Mendílibar,Ferencváros,Hungary,Away,1,0,W,El Kaabi 45'
+13,UEFA Europa Conference League,Round of 16,4,2024-03-07,Mendílibar,Maccabi Tel Aviv,Israel,Home,1,4,L,El Kaabi 13'
+14,UEFA Europa Conference League,Round of 16,4,2024-03-14,Mendílibar,Maccabi Tel Aviv,Israel,Away,6,1,W,Podence 10'; Fortounis 36'; El Kaabi 45'; El Kaabi 65'; Jovetić 93'; El-Arabi 103'
+15,UEFA Europa Conference League,Quarter-finals,5,2024-04-11,Mendílibar,Fenerbahçe,Türkiye,Home,3,2,W,Fortounis 8'; Jovetić 32'; Chiquinho 57'
+16,UEFA Europa Conference League,Quarter-finals,5,2024-04-18,Mendílibar,Fenerbahçe,Türkiye,Away,0,1,L,
+17,UEFA Europa Conference League,Semi-finals,6,2024-05-02,Mendílibar,Aston Villa,England,Away,4,2,W,El Kaabi 16'; El Kaabi 29'; El Kaabi 56'; Hezze 67'
+18,UEFA Europa Conference League,Semi-finals,6,2024-05-09,Mendílibar,Aston Villa,England,Home,2,0,W,El Kaabi 10'; El Kaabi 78'
+19,UEFA Europa Conference League,Final,7,2024-05-29,Mendílibar,Fiorentina,Italy,Home,1,0,W,El Kaabi 116'

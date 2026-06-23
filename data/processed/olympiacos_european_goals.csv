@@ -1,0 +1,39 @@
+match_id,competition,stage,stage_order,manager,player,minute,own_goal,venue,opponent
+1,UEFA Europa League,Third qualifying round,0,Martínez,Fortounis,1,False,Home,Genk
+2,UEFA Europa League,Third qualifying round,0,Martínez,Alexandropoulos,90,False,Away,Genk
+3,UEFA Europa League,Play-off round,1,Martínez,El Kaabi,3,False,Home,Čukarički
+3,UEFA Europa League,Play-off round,1,Martínez,El Kaabi,40,False,Home,Čukarički
+3,UEFA Europa League,Play-off round,1,Martínez,Fortounis,16,False,Home,Čukarički
+4,UEFA Europa League,Play-off round,1,Martínez,Masouras,34,False,Away,Čukarički
+4,UEFA Europa League,Play-off round,1,Martínez,Biel,45,False,Away,Čukarički
+4,UEFA Europa League,Play-off round,1,Martínez,Retsos,53,False,Away,Čukarički
+5,UEFA Europa League,Group stage,2,Martínez,El Kaabi,40,False,Home,SC Freiburg
+5,UEFA Europa League,Group stage,2,Martínez,El Kaabi,74,False,Home,SC Freiburg
+6,UEFA Europa League,Group stage,2,Martínez,Masouras,16,False,Away,TSC
+6,UEFA Europa League,Group stage,2,Martínez,Podence,57,False,Away,TSC
+7,UEFA Europa League,Group stage,2,Martínez,Fortounis,33,False,Home,West Ham United
+7,UEFA Europa League,Group stage,2,Martínez,Rodinei,45,False,Home,West Ham United
+10,UEFA Europa League,Group stage,2,Carvalhal,El Kaabi,21,False,Home,TSC
+10,UEFA Europa League,Group stage,2,Carvalhal,Podence,40,False,Home,TSC
+10,UEFA Europa League,Group stage,2,Carvalhal,Podence,42,False,Home,TSC
+10,UEFA Europa League,Group stage,2,Carvalhal,Ilić,46,False,Home,TSC
+10,UEFA Europa League,Group stage,2,Carvalhal,El-Arabi,68,False,Home,TSC
+11,UEFA Europa Conference League,Knockout round play-offs,3,Mendílibar,El Kaabi,83,False,Home,Ferencváros
+12,UEFA Europa Conference League,Knockout round play-offs,3,Mendílibar,El Kaabi,45,False,Away,Ferencváros
+13,UEFA Europa Conference League,Round of 16,4,Mendílibar,El Kaabi,13,False,Home,Maccabi Tel Aviv
+14,UEFA Europa Conference League,Round of 16,4,Mendílibar,Podence,10,False,Away,Maccabi Tel Aviv
+14,UEFA Europa Conference League,Round of 16,4,Mendílibar,Fortounis,36,False,Away,Maccabi Tel Aviv
+14,UEFA Europa Conference League,Round of 16,4,Mendílibar,El Kaabi,45,False,Away,Maccabi Tel Aviv
+14,UEFA Europa Conference League,Round of 16,4,Mendílibar,El Kaabi,65,False,Away,Maccabi Tel Aviv
+14,UEFA Europa Conference League,Round of 16,4,Mendílibar,Jovetić,93,False,Away,Maccabi Tel Aviv
+14,UEFA Europa Conference League,Round of 16,4,Mendílibar,El-Arabi,103,False,Away,Maccabi Tel Aviv
+15,UEFA Europa Conference League,Quarter-finals,5,Mendílibar,Fortounis,8,False,Home,Fenerbahçe
+15,UEFA Europa Conference League,Quarter-finals,5,Mendílibar,Jovetić,32,False,Home,Fenerbahçe
+15,UEFA Europa Conference League,Quarter-finals,5,Mendílibar,Chiquinho,57,False,Home,Fenerbahçe
+17,UEFA Europa Conference League,Semi-finals,6,Mendílibar,El Kaabi,16,False,Away,Aston Villa
+17,UEFA Europa Conference League,Semi-finals,6,Mendílibar,El Kaabi,29,False,Away,Aston Villa
+17,UEFA Europa Conference League,Semi-finals,6,Mendílibar,El Kaabi,56,False,Away,Aston Villa
+17,UEFA Europa Conference League,Semi-finals,6,Mendílibar,Hezze,67,False,Away,Aston Villa
+18,UEFA Europa Conference League,Semi-finals,6,Mendílibar,El Kaabi,10,False,Home,Aston Villa
+18,UEFA Europa Conference League,Semi-finals,6,Mendílibar,El Kaabi,78,False,Home,Aston Villa
+19,UEFA Europa Conference League,Final,7,Mendílibar,El Kaabi,116,False,Home,Fiorentina

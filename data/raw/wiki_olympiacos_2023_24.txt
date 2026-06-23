@@ -1,0 +1,3393 @@
+{{Infobox football club season
+| club = [[Olympiacos F.C.|Olympiacos]]
+| season = 2023–24
+| image = 
+| alt = 
+| caption = 
+| ownertitle = Owner
+| owner = [[Evangelos Marinakis]]
+| chrtitle = President
+| chairman = Evangelos Marinakis
+| mgrtitle = Manager
+| manager = [[Diego Martínez (Spanish footballer, born 1980)|Diego Martínez]]<br><small>(20 June 2023 - 4 December 2023)</small><br>[[Carlos Carvalhal]]<br><small>(5 December 2023 - 8 February 2024)</small><br>[[Sotiris Sylaidopoulos]] <small>(caretaker)</small><br><small>(8 February 2024 -  11 February 2024)</small><br>[[José Luis Mendilibar]]<br><small>(from 11 February 2024)</small>
+| stadium = [[Karaiskakis Stadium]]
+| league = [[Super League Greece]]
+| league result = [[2023–24 Super League Greece|3rd]]
+| cup1 = [[Greek Football Cup|Greek Cup]]
+| cup1 result = [[2023–24 Greek Football Cup|Round of 16]]
+| cup2 = [[2023–24 UEFA Europa League|Europa League]]
+| cup2 result = [[2023–24 UEFA Europa League|Group stage]]
+| cup3 = [[2023–24 UEFA Europa Conference League|Europa Conference League]]
+| cup3 result = [[2023–24 UEFA Europa Conference League|'''Winners''']]
+| league topscorer = <br>[[Ayoub El Kaabi]] (17)
+| season topscorer = <br>Ayoub El Kaabi (33)
+| highest attendance = 33,000
+| lowest attendance = 14,627
+| largest win = [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]] 1–6 Olympiacos
+| largest loss = [[SC Freiburg]] 5–0 Olympiacos
+| pattern_la1 = _standard2324h
+| pattern_b1 = _olympiacosfc2324h
+| pattern_ra1 = _standard2324h
+| pattern_sh1 = _standard2324h
+| pattern_so1 = _color_3_stripes_white
+| leftarm1 = E60000
+| body1 = FFFFFF
+| rightarm1 = E60000
+| shorts1 = E60000
+| socks1 = E60000
+| pattern_la2 = _slovanb2324a
+| pattern_b2 = _olympiacosfc2324a
+| pattern_ra2 = _slovanb2324a
+| pattern_sh2 = _celta2324h
+| pattern_so2 = _slovanb2324a
+| leftarm2 = FFFFFF
+| body2 = FFFFFF
+| rightarm2 = FFFFFF
+| shorts2 = FFFFFF
+| socks2 = FFFFFF
+| pattern_la3 = _olympiacosfc2324t
+| pattern_b3 = _olympiacosfc2324t
+| pattern_ra3 = _olympiacosfc2324t
+| pattern_sh3 = _olympiacosfc2324t
+| pattern_so3 = _olympiacosfc2324tl
+| leftarm3 = FFFFFF
+| body3 = FFFFFF
+| rightarm3 = FFFFFF
+| shorts3 = FFFFFF
+| socks3 = FFFFFF
+| prevseason = [[2022–23 Olympiacos F.C. season|2022–23]]
+| nextseason = [[2024–25 Olympiacos F.C. season|2024–25]]
+}}
+
+The '''2023–24 season''' was the 99th season in existence of [[Olympiacos F.C.|Olympiacos]] and the club's 65th consecutive season in the top flight of [[Football in Greece|Greek football]]. The season covered the period from 1 July 2023 to 30 June 2024.
+
+In addition to the [[2023–24 Super League Greece|Greek Super League]], Olympiacos participated in this season's [[2023–24 Greek Football Cup|Greek Cup]], [[2023–24 UEFA Europa League|UEFA Europa League]] and [[UEFA Conference League]]. The club won the [[2024 UEFA Europa Conference League final|final]] of the latter competition, becoming the first Greek side to ever win a major European trophy.<ref name=UECLtitle>{{cite web |url=https://www.uefa.com/uefaconferenceleague/news/028d-1b01e5ec31a5-144c1f00e4f3-1000--olympiacos-1-0-fiorentina-aet-el-kaabi-swoops-to-secure-g/ |title=El Kaabi swoops to secure Greece's first major European trophy |publisher=UEFA |date=29 May 2024 |access-date=30 May 2024 }}</ref>
+
+== Players ==
+=== First team ===
+{{updated|10 May 2024}}<ref name="Team">{{cite web |url=https://www.olympiacos.org/en/page/1913/team |title=Team |publisher=olympiacos.org |accessdate=3 January 2021}}</ref>
+{| class="wikitable" style="text-align:center; font-size:90%; width:100%"
+|-
+!style="text-align:center;"|Squad No.
+!style="text-align:center;"|Name
+!style="text-align:center;"|Nationality
+!style="text-align:center;"|Position(s)
+!style="text-align:center;"|Place of birth
+!style="text-align:center;"|Date of birth (Age)
+!style="text-align:center;"|Previous club
+|-
+!colspan="8" style="text-align:center"|Goalkeepers
+|-
+|1
+|[[Alexandros Paschalakis]]
+|{{flagicon|Greece}}
+|[[Association football positions#Goalkeeper|GK]]
+|[[Athens]], Greece
+|28 July 1989 (33)
+|{{flagicon|Greece}} [[PAOK FC|PAOK]]
+|-
+|88
+|[[Konstantinos Tzolakis]]
+|{{flagicon|Greece}}
+|[[Association football positions#Goalkeeper|GK]]
+|[[Chania]], Greece
+|8 November 2002 (21)
+|{{flagicon|Greece}} [[Olympiacos F.C. Youth Academy|Olympiacos U19]]
+|-
+|99
+|[[Athanasios Papadoudis]]
+|{{flagicon|Greece}}
+|[[Association football positions#Goalkeeper|GK]]
+|[[Athens]], Greece
+|6 September 2003 (20)
+|{{flagicon|Greece}} [[Olympiacos F.C. Youth Academy|Olympiacos U19]] 
+|-
+!colspan="8" style="text-align:center"|Defenders
+|-
+|3
+|[[Francisco Ortega (footballer, born 1999)|Francisco Ortega]]
+|{{flagicon|Argentina}}
+|[[Left back|LB]]
+|[[Santa Fe, Argentina|Santa Fe]], Argentina
+|19 March 1999 (24)
+|{{flagicon|Argentina}} [[Club Atlético Vélez Sarsfield|Velez Sarsfield]]
+|-
+|14
+|[[Rúben Vezo]]
+|{{flagicon|Portugal}}
+|[[Centre-back|CB]]
+|[[Setúbal]], Portugal
+|25 April 1994 (29)
+|{{flagicon|Spain}} [[Levante UD|Levante]]
+|-
+|16
+|[[David Carmo]]
+|{{flagicon|Angola}}{{flagicon|Portugal}}
+|[[Centre-back|CB]]
+|[[Aveiro, Portugal|Aveiro]], Portugal
+|19 July 1999 (24)
+|{{flagicon|Portugal}} [[FC Porto|Porto]]
+|-
+|18
+|[[Quini (footballer, born 1989)|Quini]]
+|{{flagicon|Spain}}
+|[[Right back|RB]]/[[Left back|LB]]
+|[[Fernán Núñez]], Spain
+|24 September 1989 (33)
+|{{flagicon|Spain}} [[Granada CF|Granada]]
+|-
+|23
+|[[Rodinei]]
+|{{flagicon|Brazil}}
+|[[Right back|RB]]
+|[[Tatuí]], Brazil
+|29 January 1992 (31)
+|{{flagicon|Brazil}} [[CR Flamengo|Flamengo]]
+|-
+|27
+|[[Omar Richards]]
+|{{flagicon|England}}{{flagicon|Jamaica}}
+|[[Left back|LB]]
+|[[London Borough of Lewisham|Lewisham]], England
+|15 February 1998 (25)
+|{{flagicon|England}} [[Nottingham Forest]] 
+|-
+|36
+|[[Nelson Abbey]]
+|{{flagicon|England}}{{flagicon|Nigeria}}
+|[[Centre-back|CB]]
+|[[Reading, Berkshire]], England
+|28 August 2003 (20)
+|{{flagicon|England}} [[Reading F.C.|Reading]]
+|-
+|41
+|[[Giulian Biancone]]
+|{{flagicon|France}}
+|[[Right back|RB]]/[[Centre-back|CB]]
+|[[Fréjus]], France
+|31 March 2000 (23)
+|{{flagicon|England}} [[Nottingham Forest]] 
+|-
+|45
+|[[Panagiotis Retsos]]
+|{{flagicon|Greece}}
+|[[Centre back|CB]]
+|[[Johannesburg]], South Africa
+|9 August 1998 (24)
+|{{flagicon|Italy}} [[Hellas Verona F.C.|Hellas Verona]]
+|-
+|65
+|[[Apostolos Apostolopoulos]]
+|{{flagicon|Greece}}
+|[[Left back|LB]]
+|[[Serres]], Greece
+|11 December 2002 (22)
+|{{flagicon|Greece}} [[Panserraikos F.C.|Panserraikos]]
+|-
+|74
+|[[Andreas Ntoi]]
+|{{flagicon|Greece}}{{flagicon|Albania}}
+|[[Centre back|CB]]/[[Defensive midfielder|DM]]
+|[[Athens]], Greece
+|2 February 2003 (20)
+|{{flagicon|Greece}} [[Olympiacos F.C. Youth Academy|Olympiacos U19]] 
+|-
+!colspan="8" style="text-align:center"|Midfielders
+|-
+|5
+|[[André Horta]]
+|{{flagicon|Portugal}}
+|[[Central midfielder|CM]]
+|[[Almada]], Portugal
+|7 November 1996 (27)
+|{{flagicon|Portugal}} [[S.C. Braga|Braga]]
+|-
+|6
+|[[Chiquinho (footballer, born 1995)|Chiquinho]]
+|{{flagicon|Portugal}}
+|[[Central midfielder|CM]]/[[Attacking midfielder|AM]]
+|[[Santo Tirso]], Portugal
+|19 July 1995 (28)
+|{{flagicon|Portugal}} [[S.L. Benfica|Benfica]]
+|-
+|7
+|[[Kostas Fortounis]]
+|{{flagicon|Greece}}
+|[[Attacking midfielder|AM]]
+|[[Trikala]], Greece
+|16 October 1992 (30)
+|{{flagicon|Germany}} [[1. FC Kaiserslautern|Kaiserslautern]]
+|-
+|8
+|[[Vicente Iborra]]
+|{{flagicon|Spain}}
+|[[Defensive midfielder|DM]]
+|[[Moncada, Valencia|Moncada]], Spain
+|16 January 1988 (35)
+|{{flagicon|ESP}} [[Levante UD|Levante]]
+|-
+|10
+|[[Gelson Martins]]
+|{{flagicon|Portugal}}{{flagicon|Cape Verde}}
+|[[Midfielder#Winger|RW]]
+|[[Praia]], Cape Verde
+|11 May 1995 (28)
+|{{flagicon|France}} [[AS Monaco FC|Monaco]]
+|-
+|15
+|[[Sotiris Alexandropoulos]]
+|{{flagicon|Greece}}
+|[[Midfielder#Defensive midfielder|DM]]/[[Midfielder#Central midfielder|CM]]
+|[[Athens]], Greece
+|26 November 2001 (21)
+|{{flagicon|Portugal}} [[Sporting CP]]
+|-
+|17
+|[[Jovane Cabral]]
+|{{flagicon|Cape Verde}}{{flagicon|Portugal}}
+|[[Midfielder#Winger|LW]]/[[Midfielder#Winger|RW]]
+|[[Assomada]], Cape Verde
+|14 June 1998 (25)
+|{{flagicon|Portugal}} [[Sporting CP]]
+|-
+|19
+|[[Georgios Masouras]]
+|{{flagicon|Greece}}
+|[[Midfielder#Winger|LW]]/[[Midfielder#Winger|RW]]
+|Kechrinia, Greece
+|24 August 1996 (26)
+|{{flagicon|Greece}} [[Panionios]]
+|-
+|20
+|[[João Carvalho]]
+|{{flagicon|Portugal}}
+|[[Midfielder#Winger|LW]]/[[Attacking midfielder|AM]]
+|[[Castanheira de Pera]], Portugal
+|9 March 1997 (26)
+|{{flagicon|England}} [[Nottingham Forest F.C.|Nottingham Forest]]
+|-
+|32
+|[[Santiago Hezze]]
+|{{flagicon|Argentina}}{{flagicon|Poland}}
+|[[Defensive midfielder|DM]]
+|[[Buenos Aires]], Argentina
+|22 October 2001 (22)
+|{{flagicon|Argentina}} [[Club Atlético Huracán|Huracán]]
+|-
+|56
+|[[Daniel Podence]]
+|{{flagicon|Portugal}}
+||[[Midfielder#Winger|LW]]/[[Midfielder#Winger|RW]]
+|[[Oeiras, Portugal]]
+|21 October 1995 (27)
+|{{flagicon|England}} [[Wolverhampton Wanderers F.C.|Wolves]]
+|-
+|77
+|[[Ivan Brnić]]
+|{{flagicon|Croatia}}
+|[[Midfielder#Winger|LW]]
+|[[Split, Croatia|Split]], Croatia
+|23 August 2001 (22)
+|{{flagicon|Slovenia}} [[NK Maribor|Maribor]]
+|-
+!colspan="8" style="text-align:center"|Forwards
+|-
+|9
+|[[Ayoub El Kaabi]]
+|{{flagicon|Morocco}}
+|[[Forward (association football)|FW]]
+|[[Casablanca]], Morocco
+|25 June 1993 (30)
+|{{flagicon|Qatar}} [[Al Sadd SC|Al Sadd]]
+|-
+|11
+|[[Youssef El-Arabi]]
+|{{flagicon|Morocco}}{{flagicon|France}}
+|[[Forward (association football)|FW]]
+|[[Caen]], France
+|3 February 1987 (36)
+|{{flagicon|Qatar}} [[Al-Duhail SC|Al-Duhail]]
+|-
+|22
+|[[Stevan Jovetic]]
+|{{flagicon|Montenegro}}
+|[[Forward (association football)|FW]]
+|[[Podgorica|Titograd]], Montenegro
+|2 November 1989 (33)
+|{{flagicon|Germany}} [[Hertha BSC|Hertha Berlin]]
+|-
+|29
+|[[Fran Navarro]]
+|{{flagicon|Spain}}
+|[[Forward (association football)|FW]]
+|[[Valencia]], Spain
+|3 February 1998 (26)
+|{{flagicon|Portugal}} [[F.C. Porto|Porto]]     
+|}
+
+=== Out of team ===
+{{updated|2 February 2024}}
+{| class="wikitable" style="text-align:center; font-size:90%; width:80%"
+|-
+!style="text-align:center;"|Name
+!style="text-align:center;"|Nationality
+!style="text-align:center;"|Position(s)
+!style="text-align:center;"|Date of birth (Age)
+|-
+|[[Mady Camara]]
+|{{flagicon|Guinea}}
+|[[Central midfielder|CM]]
+|28 February 1997 (26)
+|}
+
+== Backroom staff ==
+
+===Coaching staff===
+
+{| class="wikitable" style="text-align: left"
+|-
+! width=200| Position
+! width=430| Staff <ref>{{cite web |url=https://www.olympiacos.org/en/coachingstaff/head-coach/ |title=Head coach |publisher=olympiacos.org |accessdate=24 September 2022}}</ref><ref>{{cite web |url=https://www.olympiacos.org/en/director-of-football/director-of-football/ |title=Director of football |publisher=olympiacos.org |accessdate=24 September 2022}}</ref><ref>{{cite web |url=https://www.olympiacos.org/coachcategory/assistants-to-coach/ |title=Assistants to Coach |publisher=olympiacos.org |accessdate=24 September 2022}}</ref><ref>{{cite web |url=https://www.olympiacos.org/member/kristian-karempe/ |title=Sport director |publisher=olympiacos.org |accessdate=24 September 2022}}</ref>
+|-
+| rowspan=3| Sports director
+| {{flagicon|SRB}} [[Darko Kovačević]] (from 5/2/24)
+|-
+| {{flagicon|POR}} Pedro Alves (from 5/12/23 until 5/2/24)
+|-
+| {{flagicon|SPA}} Antonio Cordon (from 1/6/23 until 5/12/23)
+|-
+| Assistant sports director
+| {{flagicon|SPA}} Jose Ignacio Navarro
+|-
+| Strategic Advisor & Ambassador
+| {{flagicon|FRA}} [[Christian Karembeu]]
+|-
+| Head of football department
+| {{flagicon|GRE}} [[Avraam Papadopoulos]] (until 16/10/23)
+|-
+| rowspan=4| Head coach
+|{{flagicon|SPA}} [[José Luis Mendilibar]] (from 11/2/24)
+|-
+|{{flagicon|GRE}} [[Sotiris Sylaidopoulos]] <small>(caretaker)</small> (from 8/2/24 until 11/2/24)
+|-
+|{{flagicon|POR}} [[Carlos Carvalhal]] (from 5/12/23 until 8/2/24)
+|-
+| {{flagicon|SPA}} [[Diego Martínez (Spanish footballer, born 1980)|Diego Martínez]] (from 20/6/23 until 5/12/23)
+|-
+| rowspan=6| Assistant coaches
+| {{flagicon|SPA}} Antonio Jose Ruiz Perez (from 11/2/24)
+|-
+| {{flagicon|SPA}} Francisco Manuel Rico Castro (from 11/2/24)
+|-
+| {{flagicon|POR}} João Mário (from 5/12/23 until 8/2/24)
+|-
+| {{flagicon|POR}} Sérgio Ferreira (from 5/12/23 until 8/2/24)
+|-
+| {{flagicon|SPA}} Raúl Espínola Jiménez (from 20/6/23 until 5/12/23)
+|-
+| {{flagicon|SPA}} Álvaro García Peinado (from 20/6/23 until 5/12/23)
+|-
+| rowspan=2| Analysts
+| {{flagicon|GRE}} Giannis Vogiatzakis
+|-
+| {{flagicon|GRE}} Iosif Loukas
+|-
+| Video Analyst
+| {{flagicon|POR}} Tiago Pires (from 5/12/23 until 8/2/24)
+|-
+| rowspan=2| Fitness coaches
+| {{flagicon|GRE}} Christos Mourikis
+|-
+| {{flagicon|POR}} João Meireles (from 5/12/23 until 8/2/24)
+|-
+| Physical trainer
+| {{flagicon|SPA}} Víctor Lafuente Nadales (from 20/6/23 until 5/12/23)
+|-
+| rowspan=3| Goalkeepers coach
+| {{flagicon|GRE}} Panagiotis Agriogiannis
+|-
+| {{flagicon|POR}} Pedro Miranda (from 5/12/23 until 8/2/24)
+|-
+| {{flagicon|ESP}} Antonio José López Mengual (from 20/6/23 until 5/12/23)
+|-
+| Rehabilitation trainer
+| {{flagicon|GRE}} Kostas Liougkos
+|-
+!colspan="2"|Medical team <ref>{{cite web |url=https://www.olympiacos.org/en/coachcategory/medical-team/ |title=Medical team |publisher=olympiacos.org |accessdate=24 September 2022}}</ref>
+|-
+| align=left rowspan=2|Doctor
+| align=left|{{flagicon|Greece}} Christos Theos (until 23/10/23)
+|-
+| align=left|{{flagicon|Greece}} Andreas Piskopakis (from 23/10/23)
+|-
+| align=left rowspan=5|Physios
+| {{flagicon|SPA}} Benassar Sanchez (from 20/6/23 until 5/12/23)
+|-
+| align=left|{{flagicon|Greece}} Nikos Lykouresis
+|-
+| align=left|{{flagicon|Greece}} Stavros Petrocheilos
+|-
+| align=left|{{flagicon|Greece}} Konstantinos Koulidis
+|-
+| align=left|{{flagicon|Greece}} Panagiotis Karamouzas
+|-
+| align=left|Nutritionist
+| align=left|{{flagicon|Portugal}} Hernani Araujo Gomes
+|-
+!colspan="2"|Scouts <ref>{{cite web |url=https://www.olympiacos.org/en/coachcategory/scouters/ |title=Scouters |publisher=olympiacos.org |accessdate=11 June 2022}}</ref>
+|-
+|-
+| align=left|Scouting Coordinator
+| align=left|{{flagicon|Spain}} Jaime Cordon
+|-
+| align=left|Scouting and Sports Technology
+| align=left|{{flagicon|Greece}} Giannis Theodorou
+|-
+| align=left|Scout
+| align=left|{{flagicon|Greece}} Simos Havos
+|}
+
+==Transfers==
+===In===
+{| class="wikitable" style="text-align:center"
+! style="background:#eaecf0; color:#000000; width:25px;" |Νο.
+! style="background:#eaecf0; color:#000000; width:25px;" |Pos.
+! style="background:#eaecf0; color:#000000; width:45px;" |Nat.
+! style="background:#eaecf0; color:#000000; width:240px;" |Name
+! style="background:#eaecf0; color:#000000; width:45px;" |Age
+! style="background:#eaecf0; color:#000000; width:263px;" |Moving from
+! style="background:#eaecf0; color:#000000; width:145px;" |Type
+! style="background:#eaecf0; color:#000000; width:75px;" |Transfer window
+! style="background:#eaecf0; color:#000000; width:65px;" |Transfer fee
+! style="background:#eaecf0; color:#000000; width:220px;" |Notes
+|-
+|4
+|MF
+|{{fbaicon|Guinea}}
+|style="text-align:left;"|[[Mady Camara]]
+|26
+|style="text-align:left;"|{{flagicon|ITA}} [[A.S. Roma|Roma]]
+|End of Loan
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|20
+|MF
+|{{fbaicon|POR}}
+|style="text-align:left;"|[[João Carvalho]]
+|26
+|style="text-align:left;"|{{flagicon|POR}} [[G.D. Estoril Praia|Estoril]]
+|End of Loan
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|8
+|MF
+|{{fbaicon|ESP}}
+|style="text-align:left;"|[[Vicente Iborra]]
+|35
+|style="text-align:left;"|{{flagicon|ESP}} [[Levante UD|Levante]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|18
+|DF
+|{{fbaicon|ESP}}
+|style="text-align:left;"|[[Quini (footballer, born 1989)|Quini]]
+|33
+|style="text-align:left;"|{{flagicon|ESP}} [[Granada CF|Granada]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|16
+|DF
+|{{flagicon|Argentina}}
+|style="text-align:left;"|[[Nicolás Freire]]
+|29
+|style="text-align:left;"|{{flagicon|Mexico}} [[Club Universidad Nacional|UNAM]]
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|<small>Option to buy </small>
+|-
+|-
+|
+|MF
+|{{flagicon|Scotland}}
+|style="text-align:left;"|[[Jordan Holsgrove]]
+|24
+|style="text-align:left;"|{{flagicon|Portugal}} [[F.C. Paços de Ferreira|Paços de Ferreira]]  
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|25
+|DF
+|{{flagicon|Ecuador}}
+|style="text-align:left;"|[[Jackson Porozo]]
+|23
+|style="text-align:left;"|{{flagicon|France}} [[ES Troyes AC|Troyes]]  
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|<small>Option to buy </small>
+|-
+|-
+|15
+|MF
+|{{flagicon|Greece}}
+|style="text-align:left;"|[[Sotiris Alexandropoulos]]
+|21
+|style="text-align:left;"|{{flagicon|Portugal}} [[Sporting CP]]
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|<small>Option to buy €4M</small>
+|-
+|-
+|9
+|FW
+|{{flagicon|Morocco}}
+|style="text-align:left;"|[[Ayoub El Kaabi]]
+|30
+|style="text-align:left;"|{{flagicon|Qatar}} [[Al Sadd SC|Al Sadd]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|10
+|MF
+|{{flagicon|Brazil}}
+|style="text-align:left;"|[[Gustavo Scarpa]]
+|29
+|style="text-align:left;"|{{flagicon|England}} [[Nottingham Forest]]
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|77
+|MF
+|{{flagicon|Croatia}}
+|style="text-align:left;"|[[Ivan Brnić]]
+|22
+|style="text-align:left;"|{{flagicon|Slovenia}} [[NK Maribor|Maribor]]
+|Transfer
+|Summer
+|€1.3M
+|style="text-align:left;"|
+|-
+|32
+|MF
+|{{flagicon|Argentina}}
+|style="text-align:left;"|[[Santiago Hezze]]
+|21
+|style="text-align:left;"|{{flagicon|Argentina}} [[Club Atlético Huracán|Huracán]]
+|Transfer
+|Summer
+|€4M
+|style="text-align:left;"|
+|-
+|-
+|27
+|DF
+|{{flagicon|England}}
+|style="text-align:left;"|[[Omar Richards]]
+|25
+|style="text-align:left;"|{{flagicon|England}} [[Nottingham Forest]]
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|3
+|DF
+|{{flagicon|Argentina}}
+|style="text-align:left;"|[[Francisco Ortega (footballer, born 1999)|Francisco Ortega]]
+|24
+|style="text-align:left;"|{{flagicon|Argentina}} [[Club Atlético Vélez Sarsfield|Velez Sarsfield]]
+|Transfer
+|Summer
+|€4.5M
+|style="text-align:left;"|
+|-
+|-
+|98
+|MF
+|{{flagicon|Norway}}
+|style="text-align:left;"|[[Ola Solbakken]]
+|25
+|style="text-align:left;"|{{flagicon|Italy}} [[A.S. Roma|Roma]]
+|Loan
+|Summer
+|€1.5M
+|style="text-align:left;"|<small>Option to buy €4.5M</small>
+|-
+|-
+|22
+|FW
+|{{flagicon|Montenegro}}
+|style="text-align:left;"|[[Stevan Jovetic]]
+|33
+|style="text-align:left;"|{{flagicon|Germany}} [[Hertha BSC|Hertha Berlin]]   
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|56
+|MF
+|{{flagicon|Portugal}}
+|style="text-align:left;"|[[Daniel Podence]]
+|27
+|style="text-align:left;"|{{flagicon|ENG}} [[Wolverhampton Wanderers F.C.|Wolves]]
+|Loan
+|Summer
+|€1.5M
+|style="text-align:left;"|<small>Option to buy €5M</small>
+|-
+|-
+|41
+|DF
+|{{flagicon|France}}
+|style="text-align:left;"|[[Giulian Biancone]]
+|23
+|style="text-align:left;"|{{flagicon|ENG}} [[Nottingham Forest]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|22
+|DF
+|{{flagicon|Brazil}}
+|style="text-align:left;"|[[Ramon (footballer, born 2001)|Ramon]]
+|22
+|style="text-align:left;"|{{flagicon|Spain}} [[Espanyol]]
+|End of Loan
+|Winter
+|Free
+|style="text-align:left;"|
+|-
+|-
+|29
+|FW
+|{{flagicon|Spain}}
+|style="text-align:left;"|[[Fran Navarro]]
+|26
+|style="text-align:left;"|{{flagicon|POR}} [[F.C. Porto|Porto]]
+|Loan
+|Winter
+|€250k
+|style="text-align:left;"|<small>Option to buy €7.5M</small>
+|-
+|-
+|10
+|MF
+|{{flagicon|Portugal}}
+|style="text-align:left;"|[[Gelson Martins]]
+|28
+|style="text-align:left;"|{{flagicon|FRA}} [[AS Monaco FC|Monaco]]
+|Transfer
+|Winter
+|€3M
+|style="text-align:left;"|
+|-
+|-
+|6
+|MF
+|{{flagicon|Portugal}}
+|style="text-align:left;"|[[Chiquinho (footballer, born 1995)|Chiquinho]]
+|28
+|style="text-align:left;"|{{flagicon|POR}} [[S.L. Benfica|Benfica]]
+|Transfer
+|Winter
+|€500k
+|style="text-align:left;"|
+|-
+|-
+|5
+|MF
+|{{flagicon|Portugal}}
+|style="text-align:left;"|[[André Horta]]
+|27
+|style="text-align:left;"|{{flagicon|POR}} [[S.C. Braga|Braga]]
+|Loan
+|Winter
+|€200k
+|style="text-align:left;"|<small>Option to buy €4.5M</small>
+|-
+|-
+|16
+|DF
+|{{flagicon|Angola}}
+|style="text-align:left;"|[[David Carmo]]
+|24
+|style="text-align:left;"|{{flagicon|POR}} [[FC Porto|Porto]]
+|Loan
+|Winter
+|€250k
+|style="text-align:left;"|<small>Option to buy €18M</small>
+|-
+|-
+|36
+|DF
+|{{flagicon|England}}
+|style="text-align:left;"|[[Nelson Abbey]]
+|20
+|style="text-align:left;"|{{flagicon|ENG}} [[Reading F.C.|Reading]]
+|Transfer
+|Winter
+|
+|style="text-align:left;"|
+|-
+|-
+|14
+|DF
+|{{flagicon|POR}}
+|style="text-align:left;"|[[Rúben Vezo]]
+|29
+|style="text-align:left;"|{{flagicon|Spain}} [[Levante UD|Levante]]
+|Transfer
+|Winter
+|Free
+|style="text-align:left;"|
+|-
+|-
+|17
+|MF
+|{{flagicon|CPV}}
+|style="text-align:left;"|[[Jovane Cabral]]
+|25
+|style="text-align:left;"|{{flagicon|POR}} [[Sporting CP]]
+|Loan
+|Winter
+|Free
+|style="text-align:left;"|<small>Option to buy €3M</small>
+|-
+|}
+
+{{Decrease}} Total Spending: €17M
+
+===Out===
+{| class="wikitable" style="text-align:center"
+! style="background:#eaecf0; color:#000000; width:45px;" |Νο.
+! style="background:#eaecf0; color:#000000; width:45px;" |Pos.
+! style="background:#eaecf0; color:#000000; width:45px;" |Nat.
+! style="background:#eaecf0; color:#000000; width:300px;" |Name
+! style="background:#eaecf0; color:#000000; width:45px;" |Age
+! style="background:#eaecf0; color:#000000; width:300px;" |Moving to
+! style="background:#eaecf0; color:#000000; width:170px;" |Type
+! style="background:#eaecf0; color:#000000; width:75px;" |Transfer window
+! style="background:#eaecf0; color:#000000; width:55px;" |Transfer fee
+! style="background:#eaecf0; color:#000000; width:280px;" |Notes
+|-
+|94
+|FW
+|{{fbaicon|DRC}}
+|style="text-align:left;"|[[Cédric Bakambu]]
+|32
+|style="text-align:left;"|{{flagicon|UAE}} [[Al-Nasr SC (Dubai)|Al-Nasr]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|47
+|MF
+|{{fbaicon|ESP}}
+|style="text-align:left;"|[[Sergi Canós]]
+|25
+|style="text-align:left;"|{{flagicon|England}} [[Brentford F.C.|Brentford]]
+|End of Loan
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|38
+|MF
+|{{flagicon|Mali}}
+|style="text-align:left;"|[[Diadie Samassékou]]
+|27
+|style="text-align:left;"|{{flagicon|Germany}} [[TSG 1899 Hoffenheim|Hoffenheim]]
+|End of Loan
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|15
+|DF
+|{{flagicon|Greece}}
+|style="text-align:left;"|[[Sokratis Papastathopoulos]]
+|35
+|style="text-align:left;"|{{flagicon|Spain}} [[Real Betis|Betis]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|6
+|MF
+|{{flagicon|France}}
+|style="text-align:left;"|[[Yann M'Vila]]
+|33
+|style="text-align:left;"|
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|27
+|MF
+|{{flagicon|Switzerland}}
+|style="text-align:left;"|[[Pajtim Kasami]]
+|31
+|style="text-align:left;"|{{flagicon|Italy}} [[UC Sampdoria|Sampdoria]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|28
+|MF
+|{{flagicon|France}}
+|style="text-align:left;"|[[Mathieu Valbuena]]
+|38
+|style="text-align:left;"|{{flagicon|Cyprus}} [[Apollon Limassol FC|Apollon Limassol]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|
+|DF
+|{{flagicon|Greece}}
+|style="text-align:left;"|[[Fotis Kitsos]]
+|20
+|style="text-align:left;"|{{flagicon|Greece}} [[Volos F.C.|Volos]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|
+|MF
+|{{flagicon|Nigeria}}
+|style="text-align:left;"|[[Henry Onyekuru]]
+|26
+|style="text-align:left;"|{{flagicon|Turkey}} [[Adana Demirspor]]
+|Transfer
+|Summer
+||€3.5M
+|style="text-align:left;"|
+|-
+|-
+|31
+|GK
+|{{flagicon|Iceland}}
+|style="text-align:left;"|[[Ögmundur Kristinsson (footballer, born 1989)|Ögmundur Kristinsson]]
+|34
+|style="text-align:left;"|{{flagicon|Greece}} [[A.E. Kifisia F.C.|A.E. Kifisia]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|
+|MF
+|{{flagicon|Guinea}}
+|style="text-align:left;"|[[Mamadou Kané]]
+|26
+|style="text-align:left;"|{{flagicon|Cyprus}} [[Pafos FC|Pafos]]
+|Transfer
+|Summer
+|€1M
+|style="text-align:left;"|
+|-
+|-
+|
+|MF
+|{{flagicon|Scotland}}
+|style="text-align:left;"|[[Jordan Holsgrove]]
+|24
+|style="text-align:left;"|{{flagicon|Portugal}} [[G.D. Estoril Praia|Estoril Praia]]
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|
+|MF
+|{{flagicon|Denmark}}
+|style="text-align:left;"|[[Philip Zinckernagel]]
+|28
+|style="text-align:left;"|{{flagicon|Belgium}} [[Club Brugge]]
+|Transfer
+|Summer
+|€2.5M
+|style="text-align:left;"|
+|-
+|-
+|16
+|MF
+|{{flagicon|Kosovo}}
+|style="text-align:left;"|[[Zymer Bytyqi]]
+|27
+|style="text-align:left;"|{{flagicon|Turkey}} [[Antalyaspor]]
+|Transfer
+|Summer
+|€500k
+|style="text-align:left;"|
+|-
+|-
+|45
+|DF
+|{{flagicon|Moldova}}
+|style="text-align:left;"|[[Oleg Reabciuk]]
+|25
+|style="text-align:left;"|{{flagicon|Russia}} [[FC Spartak Moscow|Spartak Moscow]]
+|Transfer
+|Summer
+|€6M
+|style="text-align:left;"|
+|-
+|-
+|
+|MF
+|{{flagicon|Guinea}}
+|style="text-align:left;"|[[Aguibou Camara]]
+|22
+|style="text-align:left;"|{{flagicon|Greece}} [[Atromitos F.C.|Atromitos]]
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|
+|MF
+|{{flagicon|Argentina}}
+|style="text-align:left;"|[[Maximiliano Lovera]]
+|24
+|style="text-align:left;"|{{flagicon|Argentina}} [[Rosario Central]]
+|Loan
+|Summer
+|€470k
+|style="text-align:left;"|<small>Option to buy €800k</small>
+|-
+|-
+|77
+|MF
+|{{flagicon|Cape Verde}}
+|style="text-align:left;"|[[Garry Rodrigues]]
+|32
+|style="text-align:left;"|{{flagicon|Turkey}} [[MKE Ankaragücü|Ankaragücü]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|
+|MF
+|{{flagicon|Portugal}}
+|style="text-align:left;"|[[Pedro Rodrigues (footballer)|Pêpê]]
+|26
+|style="text-align:left;"|{{flagicon|Cyprus}} [[Pafos FC|Pafos]]
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|<small>Option to buy</small>
+|-
+|-
+|
+|MF
+|{{flagicon|France}}
+|style="text-align:left;"|[[Abdoulaye Dabo]]
+|22
+|style="text-align:left;"|{{flagicon|Turkey}} [[Adanaspor]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|
+|MF
+|{{flagicon|Greece}}
+|style="text-align:left;"|[[Vasilios Sourlis]]
+|20
+|style="text-align:left;"|{{flagicon|Greece}} [[Asteras Tripolis F.C.|Asteras Tripolis]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|22
+|DF
+|{{flagicon|Brazil}}
+|style="text-align:left;"|[[Ramon (footballer, born 2001)|Ramon]]
+|22
+|style="text-align:left;"|{{flagicon|Spain}} [[Espanyol]]
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|<small>Option to buy €3.5M</small>
+|-
+|-
+|
+|DF
+|{{flagicon|Greece}}
+|style="text-align:left;"|[[Alexios Kalogeropoulos]]
+|19
+|style="text-align:left;"|{{flagicon|Greece}} [[Volos F.C.|Volos]]
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|24
+|DF
+|{{flagicon|Senegal}}
+|style="text-align:left;"|[[Ousseynou Ba]]
+|27
+|style="text-align:left;"|{{flagicon|Turkey}} [[İstanbul Başakşehir F.K.|Başakşehir]]
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|<small>Option to buy </small>
+|-
+|-
+|5
+|MF
+|{{flagicon|Greece}}
+|style="text-align:left;"|[[Andreas Bouchalakis]]
+|30
+|style="text-align:left;"|{{flagicon|Germany}} [[Hertha Berlin]]
+|Transfer
+|Summer
+|€400k
+|style="text-align:left;"|
+|-
+|-
+|6
+|MF
+|{{flagicon|South Korea}}
+|style="text-align:left;"|[[Hwang In-beom]]
+|27
+|style="text-align:left;"|{{flagicon|Serbia}} [[Red Star Belgrade|Red Star]]
+|Transfer
+|Summer
+|€5.5M
+|style="text-align:left;"|
+|-
+|-
+|
+|MF
+|{{flagicon|Cameroon}}
+|style="text-align:left;"|[[Pierre Kunde]]
+|28
+|style="text-align:left;"|{{flagicon|Greece}} [[Atromitos F.C.|Atromitos]]
+|Loan
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|
+|MF
+|{{fbaicon|SRB}}
+|style="text-align:left;"|[[Lazar Ranđelović]]
+|26
+|style="text-align:left;"|{{flagicon|Russia}} [[Rubin Kazan]]
+|Transfer
+|Loan
+|€1M
+|style="text-align:left;"|
+|-
+|-
+|
+|FW
+|{{flagicon|Egypt}}
+|style="text-align:left;"|[[Ahmed Hassan (footballer, born 1993)|Ahmed Hassan]]
+|29
+|style="text-align:left;"|{{flagicon|Turkey}} [[Pendikspor]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|
+|DF
+|{{flagicon|Senegal}}
+|style="text-align:left;"|[[Pape Abou Cissé]]
+|27
+|style="text-align:left;"|{{flagicon|Turkey}} [[Adana Demirspor]]
+|Transfer
+|Summer
+|€600k
+|style="text-align:left;"|
+|-
+|-
+|
+|FW
+|{{flagicon|Mauritania}}
+|style="text-align:left;"|[[Aboubakar Kamara]]
+|28
+|style="text-align:left;"|{{flagicon|UAE}} [[Al Jazira Club|Al-Jazira]]
+|Transfer
+|Summer
+|Free
+|style="text-align:left;"|
+|-
+|-
+|10
+|MF
+|{{flagicon|Brazil}}
+|style="text-align:left;"|[[Gustavo Scarpa]]
+|29
+|style="text-align:left;"|{{flagicon|England}} [[Nottingham Forest]]
+|End of Loan
+|Winter
+|Free
+|style="text-align:left;"|
+|-
+|-
+|98
+|MF 
+|{{flagicon|Norway}}
+|style="text-align:left;"|[[Ola Solbakken]]  
+|25 
+|style="text-align:left;"|{{flagicon|Italy}} [[A.S. Roma|Roma]]
+|End of Loan
+|Winter
+|Free
+|style="text-align:left;"|
+|-
+|-
+|14
+|DF
+|{{flagicon|Greece}}
+|style="text-align:left;"|[[Thanasis Androutsos]]
+|26
+|style="text-align:left;"|{{flagicon|Germany}} [[VFL Osnabrück|Osnabrück]]
+|Transfer
+|Winter
+|Free
+|style="text-align:left;"|
+|-
+|-
+|16
+|DF
+|{{flagicon|Argentina}}
+|style="text-align:left;"|[[Nicolás Freire]]
+|29
+|style="text-align:left;"|{{flagicon|Mexico}} [[Club Universidad Nacional|UNAM]]
+|End of Loan
+|Winter
+|Free
+|style="text-align:left;"|
+|-
+|-
+|17
+|MF
+|{{flagicon|Greece}}
+|style="text-align:left;"|[[Marios Vrousai]]
+|25
+|style="text-align:left;"|{{flagicon|Portugal}} [[Rio Ave F.C.|Rio Ave]]
+|Loan
+|Winter
+|Free
+|style="text-align:left;"|
+|-
+|-
+|25
+|DF
+|{{flagicon|Ecuador}}
+|style="text-align:left;"|[[Jackson Porozo]]
+|23
+|style="text-align:left;"|{{flagicon|France}} [[ES Troyes AC|Troyes]]  
+|End of Loan
+|Winter
+|Free
+|style="text-align:left;"|
+|-
+|-
+|21
+|MF
+|{{flagicon|Spain}}
+|style="text-align:left;"|[[Pep Biel]]
+|26
+|style="text-align:left;"|{{flagicon|Germany}} [[FC Augsburg|Augsburg]]  
+|Loan
+|Winter
+|Free
+|style="text-align:left;"|<small>Option to buy €5M</small>
+|-
+|-
+|22
+|DF
+|{{flagicon|Brazil}}
+|style="text-align:left;"|[[Ramon (footballer, born 2001)|Ramon]]
+|22
+|style="text-align:left;"|{{flagicon|Brazil}} [[Cuiabá Esporte Clube|Cuiabá]]
+|Loan
+|Winter
+|Free
+|style="text-align:left;"|
+|-
+|-
+|}
+
+{{Increase}} Total Income: €21.47M
+
+Net Income: {{Increase}} €4.47M
+
+== Friendlies ==
+{{legend2|#CCFFCC|Win|border=1px solid #AAAAAA}}
+{{legend2|#FFFFCC|Draw|border=1px solid #AAAAAA}}
+{{legend2|#FFCCCC|Loss|border=1px solid #AAAAAA}}
+<!--{{legend2|#FFFFFF|Upcoming fixture|border=1px solid #AAAAAA}}-->
+{{Football box collapsible
+|round = 
+|date = 8 July 2023
+|time = 18:00 [[Eastern European Summer Time|EEST]]
+|team1 = [[1. FC Slovácko|Slovácko]] 
+|score = 1–2	
+|report =
+|team2 =  Olympiacos
+|goals1 = 
+*[[Pavel Juroška|Juroška]] {{goal|49|}}
+|goals2 =
+*[[Youssef El Arabi|El Arabi]] {{goal|29||44|}}
+|stadium = 
+|location = [[Schwaz]], Austria
+|attendance = 
+|referee = 
+|result = W
+}}
+{{Football box collapsible
+|round = 
+|date = 14 July 2023
+|time = 12:45 [[Eastern European Summer Time|EEST]]
+|team1 = [[FC Nordsjælland|Nordsjælland]] 
+|score = 1–1
+|report =
+|team2 =  Olympiacos
+|goals1 = 
+*[[Marcus Ingvartsen|Ingvartsen]] {{goal|42|}}
+|goals2 =
+*[[Youssef El Arabi|El Arabi]] {{goal|55|}}
+|stadium = 
+|location = [[Schwaz]], Austria
+|attendance = 
+|referee = 
+|result = D
+}}
+{{Football box collapsible
+|round = 
+|date = 19 July 2023
+|time = 13:00 [[Eastern European Summer Time|EEST]]
+|team1 = [[Sabah FC (Azerbaijan)|Sabah]]
+|score = 1–1
+|report =
+|team2 =  Olympiacos 
+|goals1 = 
+*[[Davit Volkovi|Volkovi]] {{goal|42|}}
+|goals2 =
+*[[Georgios Masouras|Masouras]] {{goal|64|}}
+|stadium = 
+|location = [[Kematen in Tirol|Kematen]], Austria
+|attendance = 
+|referee = 
+|result = D
+}}
+{{Football box collapsible
+|round = 
+|date = 26 July 2023
+|time = 21:45 [[Eastern European Summer Time|EEST]]
+|team1 = [[Rangers F.C.|Rangers]]  
+|score = 1–3
+|report =
+|team2 = Olympiacos 
+|goals1 = 
+*[[James Tavernier|Tavernier]] {{goal|52|pen.}}
+|goals2 =
+*[[Kostas Fortounis|Fortounis]] {{goal|44|}}
+*[[Joao Carvalho|Carvalho]] {{goal|57||70|}}
+|stadium = [[Ibrox Stadium]]
+|location = [[Glasgow]], Scotland
+|attendance = 
+|referee = 
+|result = W
+}}
+{{Football box collapsible
+|round = 
+|date = 29 July 2023
+|time = 17:00 [[Eastern European Summer Time|EEST]]
+|team1 = [[Norwich City F.C.|Norwich]]  
+|score = 2–0
+|report =
+|team2 =  Olympiacos 
+|goals1 = 
+*[[Kenny McLean|McLean]] {{goal|20|}}
+*[[Josh Sargent|Sargent]] {{goal|49|}}
+|goals2 =
+|stadium = [[Carrow Road]]
+|location = [[Norwich]], England
+|attendance = 
+|referee = 
+|result = L
+}}
+{{Football box collapsible
+|round = 
+|date = 2 August 2023
+|time = 19:30[[Eastern European Summer Time|EEST]]
+|team1 = [[Asteras Tripolis F.C.|Asteras Tripolis]] 
+|score = 0–2 
+|report =
+|team2 =  Olympiacos 
+|goals1 = 
+|goals2 =
+*[[Youssef El Arabi|El Arabi]] {{goal|}}
+*[[Kostas Fortounis|Fortounis]] {{goal|}}
+|stadium = 
+|location = [[Piraeus]], Greece
+|attendance = 
+|referee = 
+|result =W 
+}}
+
+==Competitions==
+===Overview===
+{{Fb overview2
+|c=4
+|c1=[[2023–24 Super League Greece|Super League Greece]] |fm1= |lm1= |sr1=Matchday 1 |fp1=3rd |w1=23 |d1=5 |l1=8 |f1=78 |a1=36
+|c2=[[2023–24 Greek Football Cup|Greek Football Cup]] |fm2= |lm2= |sr2=Round of 16 |fp2=Round of 16 |w2=0 |d2=2 |l2=0 |f2=1 |a2=1
+|c3=[[2023–24 UEFA Europa League|UEFA Europa League]] |fm3= |lm3= |sr3=Third qualifying round |fp3=Group Stage |w3=5 |d3=2 |l3=3 |f3=19 |a3=16
+|c4=[[2023–24 UEFA Europa Conference League|UEFA Conference League]] |fm4= |lm4= |sr4=Knockout round play-offs|fp4=Winner |w4=7 |d4=0 |l4=2 |f4=19 |a4=10
+|u=20 May 2024
+|s=
+}}
+
+===Super League Greece===
+{{main|2023–24 Super League Greece}}
+
+====League table====
+{{2023–24 Super League Greece table|showteam=OLY}}
+
+==== Results summary ====
+{{Fb rs |hw=10 |hd=0 |hl=3 |hgf=36|hga=13|aw=8 |ad=3 |al=2 |agf=22 |aga=11 }}
+{{Fb rs footer|u= |s=[https://www.slgr.gr/el/schedule/]|date=3 March 2024}}
+
+==== Results by matchday ====
+{{#invoke:sports rbr table|table|legendpos=b|header=Matchday
+|label1= Ground
+| res1=H/H/H/A/Η/H/A/H/A/H/A/H/A/A/A/A/H/A/A/H/A/H/A/H/A/H
+|label2= Result
+| res2=W/W/W/D/W/W/W/L/W/L/W/W/D/W/D/L/L/W/W/W/L/W/W/W/W/W
+|label3= Position
+| res3=3/1/1/1/1/1/1/2/2/2/2/2/4/4/3/4/4/4/4/4/4/4/4/4/4/3
+<!-- -->
+|text_H=Home|text_A=Away
+|color_W=green2|text_W=Win
+|color_D=yellow2|text_D=Draw
+|color_L=red2|text_L=Loss
+|color_10-=green1|color_20-=red1
+
+|source=[https://www.slgr.gr/el/schedule/ Super League Greece] 
+|updated=
+|date=3 March 2024
+}}
+
+==== Regular season matches ====
+{{legend2|#CCFFCC|Win|border=1px solid #AAAAAA}}
+{{legend2|#FFFFCC|Draw|border=1px solid #AAAAAA}}
+{{legend2|#FFCCCC|Loss|border=1px solid #AAAAAA}}
+<!--{{legend2|#CCCCCC|Postponed|border=1px solid #AAAAAA}}-->
+
+{{footballbox collapsible
+|round = 1
+|date = 20 August 2023
+|time = 22:00 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos
+|score = 2–0
+|team2 = [[Panserraikos F.C.|Panserraikos]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324003/
+|goals1 = 
+*[[João Carvalho|Carvalho]] {{yel|33}}
+*[[Panagiotis Retsos|Retsos]] {{yel|48}}
+*[[Gustavo Scarpa|Scarpa]] {{yel|59}}
+*[[Pep Biel|Biel]] {{goal|63|}}
+*[[Youssef El Arabi|El Arabi]] {{goal|87|pen.}}
+|goals2 = 
+*[[Tomáš Hájek|Hájek]] {{sentoff|0|4}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 0
+|referee = Ioannis Papadopoulos
+}}
+{{footballbox collapsible
+|round = 2
+|date = 27 August 2023
+|time = 21:30 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos
+|score = 4–0
+|team2 = [[Atromitos F.C.|Atromitos]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324010/
+|goals1 = 
+*[[Georgios Masouras|Masouras]] {{goal|32||49}} 
+*[[Mady Camara|Camara]] {{goal|45}}, {{yel|54}}
+*[[Quini (footballer, born 1989)|Quini]] {{goal|77}}
+|goals2 = 
+*[[Panagiotis Tsintotas|Tsintotas]] {{sentoff|2|49|90+4}}
+*[[Samúel Friðjónsson|Friðjónsson]] {{yel|52}}
+*[[Lucas Acevedo|Acevedo]] {{yel|53}}
+*[[Nikos Athanasiou|Athanasiou]] {{yel|87}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 18,458
+|referee = Konstantinos Perrakis
+}}
+{{footballbox collapsible
+|round = 3
+|date = 3 September 2023
+|time = 20:00 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos
+|score = 4–0
+|team2 = [[PAS Lamia 1964|Lamia]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324018/
+|goals1 = 
+*[[Georgios Masouras|Masouras]] {{goal|17}} 
+*[[Kostas Fortounis|Fortounis]] {{goal|32}}
+*[[Panagiotis Retsos|Retsos]] {{yel|35}}
+*[[Stavros Vasilantonopoulos|Vasilantonopoulos]] {{goal|62|o.g.}}
+*[[Pep Biel|Biel]] {{yel|69}}
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|90+5}}
+|goals2 = 
+*[[Adam Tzanetopoulos|Tzanetopoulos]] {{yel|16}}
+*[[Rubén Martínez (footballer, born 1989)|Martínez]] {{yel|38}}
+*[[Vykintas Slivka|Slivka]] {{yel|56}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 21,569
+|referee = Vangelis Manouchos
+}}
+{{footballbox collapsible
+|round = 4
+|date = 17 September 2023
+|time = 21:30 [[Eastern European Summer Time|EEST]]
+|team1 = [[AEK Athens F.C.|AEK Athens]]
+|score = 1–1
+|team2 = Olympiacos
+|result = D
+|report = https://www.slgr.gr/el/game/2324022/
+|goals1 = 
+*[[Ezequiel Ponce|Ponce]] {{goal|22}}
+*[[Damian Szymański|Szymański]] {{yel|25}}
+*[[Lazaros Rota|Rota]] {{yel|49}}
+|goals2 = 
+*[[Kostas Fortounis|Fortounis]] {{yel|15}}
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|38}}
+*[[Pep Biel|Biel]] {{yel|62}}
+*[[Rodinei]] {{yel|79}}
+*[[Alexandros Paschalakis|Paschalakis]] {{yel|83}}
+|stadium = [[Agia Sophia Stadium]]
+|location = [[Nea Filadelfeia]]
+|attendance = 29,421
+|referee = [[Artur Soares Dias]] ([[Portuguese Football Federation|Portugal]])
+}}
+{{footballbox collapsible
+|round = 5
+|date = 24 September 2023
+|time = 17:00 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos
+|score = 4–0
+|team2 = [[A.E. Kifisia F.C.|A.E. Kifisia]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324031/
+|goals1 = 
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|21|pen.}}
+*[[Daniel Podence|Podence]] {{goal|25}}
+*[[Sotiris Alexandropoulos|Alexandropoulos]] {{yel|50}}
+*[[Stevan Jovetic|Jovetic]] {{goal|64|pen.}}
+*[[Vicente Iborra|Iborra]] {{goal|90+4}}
+|goals2 = 
+*[[Nikos Peios|Peios]] {{yel|19}}
+*[[Giannis Masouras|Masouras]] {{yel|48}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 20,514
+|referee = Konstantinos Katoikos
+}}
+{{footballbox collapsible
+|round = 6
+|date = 27 September 2023
+|time = 20:30 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos
+|score = 4–1
+|team2 = [[Aris Thessaloniki F.C.|Aris]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324039/
+|goals1 = 
+*[[Jakub Brabec|Brabec]] {{goal|21|o.g.}}
+*[[Quini (footballer, born 1989)|Quini]] {{yel|44}}
+*[[Mady Camara|Camara]] {{yel|60}}
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|62||70}}
+*[[Stevan Jovetic|Jovetic]] {{goal|84}}
+|goals2 = 
+*[[Rubén Pardo (footballer)|Pardo]] {{goal|47}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 20,653
+|referee= [[Mohammed Al-Hakim]] ([[Swedish Football Association|Sweden]])
+}}
+{{footballbox collapsible
+|round = 7
+|date = 1 October 2023
+|time = 20:30 [[Eastern European Summer Time|EEST]]
+|team1 = [[PAS Giannina F.C.|PAS Giannina]]
+|score = 0–3
+|team2 = Olympiacos
+|result = W
+|report = https://www.slgr.gr/el/game/2324048/
+|goals1 =
+*[[Angelos Liasos|Liasos]] {{yel|14}}
+*[[Panagiotis Tzimas|Tzimas]] {{yel|44}}
+*[[Iker Bilbao|Bilbao]] {{yel|45+2}}
+|goals2 =
+*[[Daniel Podence|Podence]] {{goal|17||23}}
+*[[Sotiris Alexandropoulos|Alexandropoulos]] {{yel|40}}
+*[[Jackson Porozo|Porozo]] {{yel|49}}
+*[[Rodinei]] {{goal|90+1}}
+|stadium = [[Zosimades Stadium]]
+|location = [[Ioannina]]
+|attendance = 2,916
+|referee = Vangelis Manouchos
+}}
+{{footballbox collapsible
+|round = 8
+|date = 22 October 2023
+|time = 19:30 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos
+|score = 0–3 (Awarded)
+|team2 = [[Panathinaikos F.C.|Panathinaikos]]
+|result = L
+|report = https://www.slgr.gr/el/game/2324052/
+|goals1 =
+*[[Andreas Ntoi|Ntoi]] {{yel|40}}
+*[[Kostas Fortounis|Fortounis]] {{yel|45}}
+*[[Mady Camara|Camara]] {{goal|48}}
+|goals2 =
+*[[Georgios Vagiannidis|Vagiannidis]] {{goal|28}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 31,914
+|referee = [[Fabio Maresca]] ([[Italian Football Federation|ITA]])
+}}
+{{footballbox collapsible
+|round = 9
+|date = 30 October 2023
+|time = 16:00 [[Eastern European Time|EET]]
+|team1 = [[OFI Crete F.C.|OFI]]
+|score = 0–2
+|team2 = Olympiacos
+|result = W
+|report = https://www.slgr.gr/el/game/2324062/
+|goals1 = 
+*[[Dan Glazer|Glazer]] {{yel|63}}
+|goals2 = 
+*[[Daniel Podence|Podence]] {{goal|10||54}}
+*[[Mady Camara|Camara]] {{yel|56}}
+*[[Jackson Porozo|Porozo]] {{yel|69}}
+*[[Panagiotis Retsos|Retsos]] {{yel|73}}
+|stadium = [[Theodoros Vardinogiannis Stadium]]
+|location = [[Heraklion]]
+|attendance = 5,100
+|referee = Aristotelis Diamantopoulos
+}}
+{{footballbox collapsible
+|round = 10
+|date = 5 November 2023
+|time = 19:30 [[Eastern European Time|EET]]
+|team1 = Olympiacos
+|score = 2–4
+|team2 = [[PAOK FC|PAOK]]
+|result = L
+|report = https://www.slgr.gr/el/game/2324066/
+|goals1 =
+*[[Santiago Hezze|Hezze]] {{yel|45+2}}
+*[[Panagiotis Retsos|Retsos]] {{yel|57}}
+*[[Mady Camara|Camara]] {{yel|76}}
+*[[Kostas Fortounis|Fortounis]] {{goal|86}}
+*[[Georgios Masouras|Masouras]] {{goal|90+8}} 
+|goals2 =
+*[[Andrija Živković|Živković]] {{goal|38}}
+*[[Brandon Thomas (footballer)|Brandon]] {{goal|56|pen.|65}}, {{yel|57}}
+*[[Magomed Ozdoyev|Ozdoyev]] {{goal|78}}
+*[[Dominik Kotarski|Kotarski]] {{yel|90+2}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 28,301
+|referee= [[Daniel Schlager]] ([[German Football Federation|GER]])
+}}
+{{footballbox collapsible
+|round = 11
+|date = 12 November 2023
+|time = 20:30 [[Eastern European Time|EET]]
+|team1 = [[Asteras Tripolis F.C.|Asteras Tripolis]]
+|score = 0–2
+|team2 = Olympiacos
+|result = W
+|report = https://www.slgr.gr/el/game/2324072/
+|goals1 = 
+*[[Nikos Papadopoulos (footballer, born 1990)|Nikos Papadopoulos]] {{yel|70}}
+*[[Diamantis Chouchoumis]] {{yel|74}}
+*[[Vasilios Mantzis]] {{yel|90+2}}
+|goals2 = 
+*[[Kostas Fortounis|Fortounis]] {{goal|69||90+6}}
+|stadium = [[Theodoros Kolokotronis Stadium]]
+|location = [[Tripoli, Greece|Tripoli]]
+|attendance = 5,171
+|referee = Ioannis Papadopoulos
+}}
+{{footballbox collapsible
+|round = 12
+|date = 25 November 2023
+|time = 17:30 [[Eastern European Time|EET]]
+|team1 = Olympiacos
+|score = 3–1
+|team2 = [[Panetolikos F.C.|Panetolikos]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324080/
+|goals1 = 
+*[[Marios Oikonomou|Oikonomou]] {{goal|17|o.g.}}
+*[[Santiago Hezze|Hezze]] {{yel|33}}
+*[[Kostas Fortounis|Fortounis]] {{goal|40}}
+*[[Giulian Biancone|Biancone]] {{yel|48}}
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|70}}
+*[[Mady Camara|Camara]] {{yel|78}}
+|goals2 = 
+*[[Ilias Chatzitheodoridis|Chatzitheodoridis]] {{goal|13}}
+*[[Juanpi]] {{yel|59}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 0
+|referee = Konstantinos Perrakis
+}}
+{{footballbox collapsible
+|round = 13
+|date = 3 December 2023
+|time = 16:30 [[Eastern European Time|EET]]
+|team1 = [[Volos F.C.|Volos]]
+|score = 2–2
+|team2 = Olympiacos
+|result = D
+|report = https://www.slgr.gr/el/game/2324088/
+|goals1 = 
+*[[Panagiotis Moraitis|Moraitis]] {{goal|20|pen.}}
+*[[Georgios Mygas|Mygas]] {{sentoff|2|38|45+12}}
+*[[Ivan Kostić (footballer, born 1995)|Kostić]] {{yel|42}} 
+*[[Alexis Trouillet|Trouillet]] {{yel|47}} 
+*[[Juan Manuel García (Argentine footballer)|García]] {{goal|51|pen.}}
+*[[Kyriakos Aslanidis|Aslanidis]] {{yel|60}} 
+*[[Maximiliano Comba|Comba]] {{yel|76}}
+*[[Quentin Cornette|Cornette]] {{yel|81}}
+|goals2 =
+*[[Panagiotis Retsos|Retsos]] {{sentoff|0|18}}
+*[[Georgios Masouras|Masouras]] {{yel|28}} 
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|44|pen.}}, {{yel|90}}
+*[[Alexis Kalogeropoulos|Kalogeropoulos]] {{goal|54|o.g.}}
+*[[Kostas Fortounis|Fortounis]] {{yel|66}}
+|stadium = [[Panthessaliko Stadium]]
+|location = [[Volos]]
+|attendance = 5,177
+|referee = Anastasios Papapetrou
+}}
+{{footballbox collapsible
+|round = 14
+|date = 18 December 2023
+|time = 18:00 [[Eastern European Time|EET]]
+|team1 = [[Panserraikos F.C.|Panserraikos]]
+|score = 0–1
+|team2 = Olympiacos
+|result = W
+|report = https://www.slgr.gr/el/game/2324097/
+|goals1 = 
+*[[Paschalis Staikos|Staikos]] {{yel|55}}
+|goals2 =
+*[[Andreas Ntoi|Ntoi]] {{yel|12}}
+*[[Youssef El Arabi|El Arabi]] {{goal|65|pen.}}
+*[[Kostas Fortounis|Fortounis]] {{yel|67}}
+*[[Giulian Biancone|Biancone]] {{yel|77}}
+*[[Santiago Hezze|Hezze]] {{yel|84}}
+|stadium = [[Serres Municipal Stadium|Serres Stadium]]
+|location = [[Serres]]
+|attendance = 0
+|referee = Petros Tsagarakis
+}}
+{{footballbox collapsible
+|round = 15
+|date = 21 December 2023
+|time = 20:30 [[Eastern European Time|EET]]
+|team1 = [[Atromitos F.C.|Atromitos]]
+|score = 0–0
+|team2 = Olympiacos
+|result = D
+|report = https://www.slgr.gr/el/game/2324102/
+|goals1 = 
+*[[Nikos Athanasiou|Athanasiou]] {{yel|71}}
+*[[Wajdi Kechrida|Kechrida]] {{yel|86}}
+*[[Samúel Friðjónsson|Friðjónsson]] {{yel|90+4}}
+|goals2 =
+*[[Rodinei]] {{yel|51}}
+|stadium = [[Peristeri Stadium]]
+|location = [[Peristeri]]
+|attendance = 0
+|referee = Spyridon Zampalas
+}}
+{{footballbox collapsible
+|round = 16
+|date = 3 January 2024
+|time = 17:00 [[Eastern European Time|EET]]
+|team1 = [[PAS Lamia 1964|Lamia]]
+|score = 1–0
+|team2 = Olympiacos
+|result = L
+|report = https://www.slgr.gr/el/game/2324112/
+|goals1 = 
+*[[Vykintas Slivka|Slivka]] {{goal|4}}, {{yel|90+2}}
+*[[Georgios Kornezos|Kornezos]] {{yel|24}}
+*[[Pedro Amaral|Amaral]] {{yel|24}}
+*[[Zoran Tošić|Tošić]] {{yel|84}}
+|goals2 =
+*[[Fran Navarro|Navarro]] {{yel|68}}
+|stadium = [[Lamia Municipal Stadium|Lamia Stadium]]
+|location = [[Lamia (city)|Lamia]]
+|attendance = 0
+|referee = Aristotelis Diamantopoulos
+}}
+{{footballbox collapsible
+|round = 17
+|date = 7 January 2024
+|time = 21:00 [[Eastern European Time|EET]]
+|team1 = Olympiacos
+|score = 1–2
+|team2 = [[AEK Athens F.C.|AEK Athens]]
+|result = L
+|report = https://www.slgr.gr/el/game/2324115/
+|goals1 = 
+*[[Georgios Masouras|Masouras]] {{goal|44}} 
+*[[Panagiotis Retsos|Retsos]] {{yel|55}}
+*[[Daniel Podence|Podence]] {{yel|57}}
+*[[Kostas Fortounis|Fortounis]] {{yel|59}}
+|goals2 = 
+*[[Levi García|García]] {{goal|32}}
+*[[Steven Zuber|Zuber]] {{goal|40}}, {{yel|70}}
+*[[Mijat Gaćinović|Gaćinović]] {{yel|78}}
+*[[Jens Jønsson|Jønsson]] {{yel|89}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 0
+|referee = Boris Marhefka ([[Slovak Football Association|Slovakia]])
+}}
+{{footballbox collapsible
+|round = 18
+|date = 14 January 2024
+|time = 17:00 [[Eastern European Time|EET]]
+|team1 = [[A.E. Kifisia F.C.|A.E. Kifisia]]
+|score = 2–3
+|team2 = Olympiacos
+|result = W
+|report = https://www.slgr.gr/el/game/2324123/
+|goals1 = 
+*[[Mateus Santos|Santos]] {{sentoff|2|45+1|90+3}}
+*[[Ivan Milićević|Milićević]] {{goal|45+2}}, {{yel|74}}
+*[[Ognjen Ožegović|Ožegović]] {{yel|47}}, {{goal|64|pen.}}
+*[[Thievy Bifouma|Bifouma]] {{yel|50}}
+*[[Giannis Masouras|Masouras]] {{yel|88}}
+|goals2 = 
+*[[Georgios Masouras|Masouras]] {{goal|11}} 
+*[[Panagiotis Retsos|Retsos]] {{sentoff|2|35|44}}
+*[[Fran Navarro|Navarro]] {{goal|39|pen.}}
+*[[Youssef El Arabi|El Arabi]] {{goal|85}}
+|stadium = Michalis Kritikopoulos Stadium
+|location = [[Kaisariani]]
+|attendance = 0
+|referee = Vangelis Manouchos
+}}
+{{footballbox collapsible
+|round = 19
+|date = 21 January 2024
+|time = 20:30 [[Eastern European Time|EET]]
+|team1 = [[Aris Thessaloniki F.C.|Aris]]
+|score = 1–2
+|team2 = Olympiacos
+|result = W
+|report = https://www.slgr.gr/el/game/2324127/
+|goals1 = 
+*[[Fabiano Leismann|Fabiano]] {{yel|19}}  
+*[[Lindsay Rose|Rose]] {{yel|37}}  
+*[[Quini (footballer, born 1989)|Quini]] {{goal|90+1|o.g.}}
+|goals2 = 
+*[[Fran Navarro|Navarro]] {{goal|17}}
+*[[Rodinei]] {{goal|21|pen.}}, {{yel|90+3}}
+*[[Sotiris Alexandropoulos|Alexandropoulos]] {{yel|78}}
+|stadium = [[Kleanthis Vikelidis Stadium]]
+|location = [[Thessaloniki]]
+|attendance = 0
+|referee= [[Morten Krogh (referee)|Morten Krogh]] ([[Danish Football Association|Denmark]])
+}}
+{{footballbox collapsible
+|round = 20
+|date = 28 January 2024
+|time = 19:30 [[Eastern European Time|EET]]
+|team1 = Olympiacos
+|score = 3–1
+|team2 = [[PAS Giannina F.C.|PAS Giannina]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324137/
+|goals1 =
+*[[Andreas Ntoi|Ntoi]] {{yel|21}}, {{goal|57}}
+*[[Fran Navarro|Navarro]] {{goal|65}}
+*[[Stevan Jovetic|Jovetic]] {{goal|90+3}}
+|goals2 =
+*[[Carles Soria|Soria]] {{yel|10}}
+*[[Daan Rienstra|Rienstra]] {{yel|18}}
+*[[Kevin Rosero|Rosero]] {{yel|54}}
+*[[Pedro Conde (footballer)|Conde]] {{goal|75|pen.}}
+*[[Zisis Karachalios|Karachalios]] {{yel|79}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 0
+|referee = Konstantinos Perrakis
+}}
+{{footballbox collapsible
+|round = 21
+|date = 4 February 2024
+|time = 21:00 [[Eastern European Time|EET]]
+|team1 = [[Panathinaikos F.C.|Panathinaikos]]
+|score = 2–0 
+|team2 = Olympiacos
+|result = L
+|report = https://www.slgr.gr/el/game/2324146/
+|goals1 =
+*[[Bernard (footballer)|Bernard]] {{goal|25}}
+*[[Willian Arão|Arão]] {{yel|39}}
+*[[Alexander Jeremejeff|Jeremejeff]] {{goal|60}}
+|goals2 =
+*[[Francisco Ortega (footballer, born 1999)|Ortega]] {{yel|6}}
+*[[Quini (footballer, born 1989)|Quini]] {{yel|74}}
+*[[Santiago Hezze|Hezze]] {{yel|77}}
+|stadium = [[Leoforos Alexandras Stadium]]
+|location = [[Athens]]
+|attendance = 0
+|referee = [[Sven Jablonski]] ([[German Football Federation|GER]])
+}}
+{{footballbox collapsible
+|round = 22
+|date = 10 February 2024
+|time = 17:30 [[Eastern European Time|EET]]
+|team1 = Olympiacos
+|score = 4–0
+|team2 = [[OFI Crete F.C.|OFI]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324149/
+|goals1 =
+*[[Georgios Masouras|Masouras]] {{goal|6}} 
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|10}}
+*[[Daniel Podence|Podence]] {{goal|34}}
+*[[Kostas Fortounis|Fortounis]] {{goal|58}}
+*[[David Carmo|Carmo]] {{yel|77}}
+|goals2 =
+*[[Nikos Marinakis|Marinakis]] {{yel|31}}
+[[Marko Bakić|Bakić]] {{yel|83}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 0
+|referee = Konstantinos Tsimenteridis
+}}
+{{footballbox collapsible
+|round = 23
+|date = 18 February 2024
+|time = 20:30 [[Eastern European Time|EET]]
+|team1 = [[PAOK FC|PAOK]]
+|score = 1–4
+|team2 = Olympiacos
+|result = W
+|report = https://www.slgr.gr/el/game/2324161/
+|goals1 =
+*[[Kiril Despodov|Despodov]] {{yel|13}}, {{goal|39}}
+*[[Brandon Thomas (footballer)|Brandon]] {{yel|71}}
+|goals2 =
+*[[Giulian Biancone|Biancone]] {{yel|12}}
+*[[Fran Navarro|Navarro]] {{goal|29}}, {{yel|68}}
+*[[Kostas Fortounis|Fortounis]] {{yel|41}}
+*[[Daniel Podence|Podence]] {{goal|54}}
+*[[Santiago Hezze|Hezze]] {{yel|57}}
+*[[Alexandros Paschalakis|Paschalakis]] {{yel|64}}
+*[[David Carmo|Carmo]] {{yel|80}}
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|83||90}}
+|stadium = [[Toumba Stadium]]
+|location = [[Thessaloniki]]
+|attendance = 25,346
+|referee = [[Christian Dingert]] ([[German Football Federation|GER]])
+}}
+{{footballbox collapsible
+|round = 24
+|date = 25 February 2024
+|time = 18:00 [[Eastern European Time|EET]]
+|team1 = Olympiacos
+|score = 2–1
+|team2 = [[Asteras Tripolis F.C.|Asteras Tripolis]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324164/
+|goals1 =
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|79|pen.|87|}}
+|goals2 =
+*[[Yevgeny Yablonsky|Yablonsky]] {{goal|45}}
+*[[Nikos Zouglis|Zouglis]] {{yel|45+3}}
+*[[Oluwatobiloba Alagbe|Alagbe]] {{yel|81}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 0
+|referee= Vasilis Fotias
+}}
+{{footballbox collapsible
+|round = 25
+|date = 28 February 2024
+|time = 17:00 [[Eastern European Time|EET]]
+|team1 = [[Panetolikos F.C.|Panetolikos]]
+|score = 1–2
+|team2 = Olympiacos
+|result = W
+|report = https://www.slgr.gr/el/game/2324174/
+|goals1 = 
+*[[Frederico Duarte|Duarte]] {{goal|33}}, {{yel|52}}
+|goals2 = 
+*[[Quini (footballer, born 1989)|Quini]] {{yel|56}}
+*[[Pedro Silva Torrejón|Torrejón]] {{goal|62|o.g.}}
+*[[Rúben Vezo|Vezo]] {{yel|73}}
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|79}}
+*[[Chiquinho (footballer, born 1995)|Chiquinho]] {{yel|90+3}}
+|stadium = [[Panetolikos Stadium]]
+|location = [[Agrinio]]
+|attendance = 2,074
+|referee = Fotis Polychronis
+}}
+{{footballbox collapsible
+|round = 26
+|date = 3 March 2024
+|time = 19:30 [[Eastern European Time|EET]]
+|team1 = Olympiacos
+|score = 3–0
+|team2 = [[Volos F.C.|Volos]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324178/
+|goals1 = 
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|27||45+6|pen.}}
+*[[Panagiotis Retsos|Retsos]] {{yel|59}}
+*[[Stevan Jovetic|Jovetic]] {{yel|77}}, {{goal|87}}
+*[[Sotiris Alexandropoulos|Alexandropoulos]] {{yel|90+5}}
+|goals2 = 
+*[[Jasin-Amin Assehnoun|Assehnoun]] {{yel|2}}
+*[[Jean Barrientos|Barrientos]] {{sentoff|0|6}}
+*[[Maximiliano Comba|Comba]] {{yel|49}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 22,599
+|referee = Petros Tsagarakis
+}}
+
+====Play-off round====
+{{:2023–24 Super League Greece|transcludesection=Play-off round|show_matches=n|showteam=OLY}}
+
+==== Results summary ====
+{{Fb rs |hw=4 |hd=0 |hl=1 |hgf=12 |hga=5 |aw=1 |ad=2 |al=2 |agf=8 |aga=7}}
+{{Fb rs footer|u= |s=[https://www.slgr.gr/el/schedule/22/141/]|date=20 May 2024}}
+
+==== Results by matchday ====
+{{#invoke:sports rbr table|table|legendpos=b|header=Matchday
+|label1= Ground
+| res1=H/A/H/A/A/H/H/A/H/A
+|label2= Result
+| res2=L/L/W/W/L/W/D/W/W/D
+|label3= Position
+| res3=4/4/4/4/4/4/4/4/3/3
+<!-- -->
+|text_H=Home|text_A=Away
+|color_W=green2|text_W=Win
+|color_D=yellow2|text_D=Draw
+|color_L=red2|text_L=Loss
+|color_10-=green1|color_20-=red1
+
+|source=[https://www.slgr.gr/el/schedule/22/141/] 
+|updated=
+|date=20 May 2024
+}}
+
+====Play-off matches====
+{{legend2|#CCFFCC|Win|border=1px solid #AAAAAA}}
+{{legend2|#FFFFCC|Draw|border=1px solid #AAAAAA}}
+{{legend2|#FFCCCC|Loss|border=1px solid #AAAAAA}}
+<!--{{legend2|#CCCCCC|Postponed|border=1px solid #AAAAAA}}-->
+{{footballbox collapsible
+|round = 1
+|date = 10 March 2024
+|time = 20:30 [[Eastern European Time|EET]]
+|team1 = Olympiacos
+|score = 1–3
+|team2 = [[Panathinaikos F.C.|Panathinaikos]]
+|result = L
+|report = https://www.slgr.gr/el/game/2324101001/
+|goals1 = 
+*[[Fran Navarro|Navarro]] {{yel|20}}
+*[[Daniel Podence|Podence]] {{goal|24}}, {{yel|26}}
+*[[Chiquinho (footballer, born 1995)|Chiquinho]] {{yel|67}}
+*[[David Carmo|Carmo]] {{yel|75}}
+*[[Youssef El Arabi|El Arabi]] {{yel|80}}
+|goals2 = 
+*[[Anastasios Bakasetas|Bakasetas]] {{goal|41}} 
+*[[Fotis Ioannidis|Ioannidis]] {{goal|45+4||70}} 
+*[[Filip Mladenović|Mladenović]] {{yel|55}}
+*[[Samet Akaydin|Akaydin]] {{yel|60}}
+*[[Rubén Pérez (footballer, born 1989)|Pérez]] {{yel|90}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 31,500
+|referee = [[Daniel Schlager]] ([[German Football Federation|GER]])
+}}
+{{footballbox collapsible
+|round = 2
+|date = 31 March 2024
+|time = 20:30 [[Eastern European Summer Time|EEST]]
+|team1 = [[AEK Athens F.C.|AEK]]
+|score = 1–0
+|team2 = Olympiacos
+|result = L
+|report = https://www.slgr.gr/el/game/2324102004/
+|goals1 = 
+*[[Lazaros Rota|Rota]] {{yel|52}}
+*[[Damian Szymański|Szymański]] {{yel|59}}
+*[[Niclas Eliasson|Eliasson]] {{goal|90+1}}, {{yel|90+2}}
+|goals2 = 
+*[[Daniel Podence|Podence]] {{yel|38}}
+*[[Chiquinho (footballer, born 1995)|Chiquinho]] {{yel|41}}
+*[[Panagiotis Retsos|Retsos]] {{yel|57}}
+*[[Kostas Fortounis|Fortounis]] {{yel|74}}
+*[[Rodinei]] {{yel|80}}
+|stadium = [[Agia Sophia Stadium]]
+|location = [[Nea Filadelfeia]]
+|attendance = 31,100
+|referee = [[Matej Jug]] ([[Football Association of Slovenia|Slovenia]])
+}}
+{{footballbox collapsible
+|round = 3
+|date = 3 April 2024
+|time = 19:00 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos
+|score = 3–0
+|team2 = [[Aris Thessaloniki F.C.|Aris]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324103007/
+|goals1 = 
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|6}}
+*[[Santiago Hezze|Hezze]] {{yel|57}}
+*[[Daniel Podence|Podence]] {{goal|60}}, {{yel|71}}
+*[[João Carvalho|Carvalho]] {{goal|89}}
+|goals2 = 
+*[[Jakub Brabec|Brabec]] {{yel|39}}
+*[[Jean Jules|Jules]] {{yel|44}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 17,526
+|referee = [[Eric Wattellier]] ([[French Football Federation|France]])
+}}
+{{footballbox collapsible
+|round = 4
+|date = 7 April 2024
+|time = 17:00 [[Eastern European Summer Time|EEST]]
+|team1 = [[PAS Lamia 1964|Lamia]]
+|score = 1–5
+|team2 = Olympiacos
+|result = W
+|report = https://www.slgr.gr/el/game/2324104012/
+|goals1 = 
+*[[David Simón|Simón]] {{yel|60}}
+*[[Toshio Lake|Lake]] {{goal|88}}
+|goals2 = 
+*[[Stevan Jovetic|Jovetic]] {{goal|22}}
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|26|pen.}} 
+*[[Panagiotis Retsos|Retsos]] {{yel|38}}
+*[[Kyriakos Papadopoulos|Papadopoulos]] {{goal|45+1|o.g.}}
+*[[Georgios Kornezos|Kornezos]] {{goal|81|o.g.}}
+*[[Youssef El Arabi|El Arabi]] {{goal|85}}
+|stadium = [[Lamia Municipal Stadium|Lamia Stadium]]
+|location = [[Lamia (city)|Lamia]]
+|attendance = 
+|referee = Alexandros Tsakalidis
+}}
+{{footballbox collapsible
+|round = 6
+|date = 21 April 2024
+|time = 20:30 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos
+|score = 2–1
+|team2 = [[PAOK FC|PAOK]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324106017/
+|goals1 = 
+*[[Quini (footballer, born 1989)|Quini]] {{goal|27}}
+*[[Nelson Abbey|Abbey]] {{yel|35}}
+*[[Gelson Martins|Martins]] {{goal|61}}
+|goals2 = 
+*[[Konstantinos Koulierakis|Koulierakis]] {{yel|25}}
+*[[Magomed Ozdoyev|Ozdoyev]] {{yel|63}}
+*[[Andrija Živković|A.Živković]] {{yel|63}}
+*[[Živko Živković|Z.Živković]] {{yel|64}}
+*[[Baba Rahman|Baba]] {{yel|90}}
+*[[Marcos Antônio (footballer, born 2000)|Marcos Antônio]] {{goal|90+2}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 29,014
+|referee = [[Miguel Nogueira]] ([[Portuguese Football Federation|Portugal]])
+}}
+{{footballbox collapsible
+|round = 7
+|date = 24 April 2024
+|time = 19:30 [[Eastern European Summer Time|EEST]]
+|team1 = [[Aris Thessaloniki F.C.|Aris]]
+|score = 1–1
+|team2 = Olympiacos
+|result = D
+|report = https://www.slgr.gr/el/game/2324107020/
+|goals1 = 
+*[[Loren Morón (footballer, born 1993)|Loren Morón]] {{goal|48}}
+*[[Álvaro Zamora|Zamora]] {{yel|82}} 
+|goals2 = 
+*[[Gelson Martins|Martins]] {{yel|11}}, {{goal|53}}
+|stadium = [[Kleanthis Vikelidis Stadium]]
+|location = [[Thessaloniki]]
+|attendance = 3,533
+|referee = [[Rade Obrenovic]] ([[Football Association of Slovenia|Slovenia]])
+}}
+{{footballbox collapsible
+|round = 8
+|date = 28 April 2024
+|time = 17:00 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos
+|score = 4–1
+|team2 = [[PAS Lamia 1964|Lamia]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324108022/
+|goals1 = 
+*[[Chiquinho (footballer, born 1995)|Chiquinho]] {{goal|24}}
+*[[Fran Navarro|Navarro]] {{goal|27}}
+*[[Daniel Podence|Podence]] {{goal|52}}
+*[[Nelson Abbey|Abbey]] {{yel|63}}
+*[[Sotiris Alexandropoulos|Alexandropoulos]] {{goal|90+3}}
+|goals2 = 
+*[[Zoran Tošić|Tošić]] {{goal|64}}
+*[[Alexandros Tereziou|Tereziou]] {{yel|90+2}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 14,627
+|referee = Aristotelis Diamantopoulos
+}}
+{{footballbox collapsible
+|round = 5
+|date = 12 May 2024
+|time = 20:00 [[Eastern European Summer Time|EEST]]
+|team1 = [[PAOK FC|PAOK]]
+|score = 2–0
+|team2 = Olympiacos
+|result = L
+|report = https://www.slgr.gr/el/game/2324105015/
+|goals1 = 
+*[[Taison]] {{goal|26}}
+*[[Stefan Schwab|Schwab]] {{yel|49}}
+*[[Brandon Thomas (footballer)|Brandon]] {{yel|57}}
+*[[Andrija Živković|Živković]] {{goal|65}}
+*[[Kiril Despodov|Despodov]] {{yel|90+2}}
+|goals2 = 
+**[[Daniel Podence|Podence]] {{yel|49}}
+*[[David Carmo|Carmo]] {{yel|54}}
+*[[Quini (footballer, born 1989)|Quini]] {{yel|62}}
+*[[Panagiotis Retsos|Retsos]] {{yel|89}}
+|stadium = [[Toumba Stadium]]
+|location = [[Thessaloniki]]
+|attendance = 22,102
+|referee = [[Willy Delajod]] ([[French Football Federation|France]])
+}}
+{{footballbox collapsible
+|round = 9
+|date = 15 May 2024
+|time = 20:00 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos
+|score = 2–0
+|team2 = [[AEK Athens F.C.|AEK]]
+|result = W
+|report = https://www.slgr.gr/el/game/2324109025/
+|goals1 = 
+*[[André Horta|Horta]] {{goal|65||90+2}}
+*[[Quini (footballer, born 1989)|Quini]] {{yel|74}}
+*[[Chiquinho (footballer, born 1995)|Chiquinho]] {{yel|84}}
+|goals2 = 
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]]
+|attendance = 30,020
+|referee = [[Tobias Stieler]] ([[German Football Association|Germany]])
+}}
+{{footballbox collapsible
+|round = 10
+|date = 19 May 2024
+|time = 20:00 [[Eastern European Summer Time|EEST]]
+|team1 = [[Panathinaikos F.C.|Panathinaikos]]
+|score = 2–2
+|team2 = Olympiacos
+|result = D
+|report = https://www.slgr.gr/el/game/2324110030/
+|goals1 = 
+*[[Daniel Mancini|Mancini]] {{yel|42}}
+*[[Anastasios Bakasetas|Bakasetas]] {{goal|45+5|pen.}} 
+*[[Bernard (footballer)|Bernard]] {{goal|59}}
+*[[Andraž Šporar|Šporar]] {{yel|90+3}}
+*[[Tin Jedvaj|Jedvaj]] {{yel|90+5}}
+|goals2 = 
+*[[Daniel Podence|Podence]] {{goal|73}}, {{sentoff|2|67|89}}
+*[[Stevan Jovetic|Jovetic]] {{goal|81}}
+*[[Gelson Martins|Martins]] {{yel|90+3}}
+*[[Konstantinos Tzolakis|Tzolakis]] {{yel|90+7}}
+*[[Quini (footballer, born 1989)|Quini]] {{yel|90+10}}
+|stadium = [[Leoforos Alexandras Stadium]]
+|location = [[Athens]]
+|attendance = 8,501
+|referee = Luis Godinho ([[Portuguese Football Federation|Portugal]])
+}}
+
+=== Greek Football Cup ===
+{{Main|2023–24 Greek Football Cup}}
+{{legend2|#CCFFCC|Win|border=1px solid #AAAAAA}}
+{{legend2|#FFFFCC|Draw|border=1px solid #AAAAAA}}
+{{legend2|#FFCCCC|Loss|border=1px solid #AAAAAA}}
+<!--{{legend2|#CCCCCC|Postponed|border=1px solid #AAAAAA}}-->
+
+==== Round of 16 ====
+{{Main|2023–24 Greek Football Cup#Round of 16}}
+{{footballbox collapsible
+|date       = 10 January 2024
+|time       = 21:30 [[Eastern European Time|EET]]
+|team1      = [[Panathinaikos F.C.|Panathinaikos]]
+|score      = 1–1
+|report     = 
+|result     = D
+|team2      = Olympiacos
+|goals1     = 
+*[[Fotis Ioannidis|Ioannidis]] {{goal|65}}, {{yel|72}}
+*[[Benjamin Verbič|Verbič]] {{yel|90+2}}
+|goals2     = 
+*[[Sotiris Alexandropoulos|Alexandropoulos]] {{yel|10}}, {{goal|45}}
+*[[Panagiotis Retsos|Retsos]] {{yel|86}}
+*[[Mady Camara|Camara]] {{yel|88}}
+|stadium    = [[Leoforos Alexandras Stadium]]
+|location   = [[Athens]]
+|attendance = 0
+|referee    =  Julian Weinberger ([[Austrian Football Association|Austria]])
+}}
+{{footballbox collapsible
+|date       = 17 January 2024
+|time       = 21:00 [[Eastern European Time|EET]]
+|team1      = Olympiacos
+|score      = 0–0
+|aet = yes
+|aggregatescore = 1–1
+|report     = 
+|result = D
+|team2      =  [[Panathinaikos F.C.|Panathinaikos]]
+|goals1     = 
+*[[Mady Camara|Camara]] {{yel|27}}
+*[[Daniel Podence|Podence]] {{yel|70}}
+*[[Santiago Hezze|Hezze]] {{yel|97}}
+|goals2     = 
+*[[Bernard (footballer)|Bernard]] {{yel|3}}
+*[[Daniel Mancini|Mancini]] {{yel|104}}
+*[[Rubén Pérez (footballer, born 1989)|Pérez]] {{yel|109}}
+|penalties1 =
+*[[Rodinei]] {{pengoal}}
+*[[Gelson Martins|Martins]] {{pengoal}}
+*[[Stevan Jovetic|Jovetic]] {{pengoal}}
+*[[Daniel Podence|Podence]] {{pengoal}}
+*[[João Carvalho|Carvalho]] {{penmiss}}
+*[[Marios Vrousai|Vrousai]] {{pengoal}}
+*[[Francisco Ortega (footballer, born 1999)|Ortega]] {{pengoal}}
+*[[Mady Camara|Camara]] {{penmiss}}
+|penaltyscore = 6–7
+|penalties2 = 
+*[[Aitor Cantalapiedra|Aitor]] {{pengoal}}
+*[[Rubén Pérez (footballer, born 1989)|Pérez]] {{pengoal}}
+*[[Willian Arão|Arão]] {{pengoal}}
+*[[Tin Jedvaj|Jedvaj]] {{pengoal}}
+*[[Filip Mladenović|Mladenović]] {{penmiss}}
+*[[Giannis Kotsiras|Kotsiras]] {{pengoal}}
+*[[Georgios Vagiannidis|Vagiannidis]] {{pengoal}}
+*[[Bart Schenkeveld|Schenkeveld]] {{pengoal}}
+|stadium    = [[Karaiskakis Stadium]]
+|location   = [[Piraeus]]
+|attendance = 0
+|referee    = Dennis Higler ([[Royal Dutch Football Association|Netherlands]])
+}}
+
+=== UEFA Europa League ===
+{{Main|2023–24 UEFA Europa League}}
+{{legend2|#CCFFCC|Win|border=1px solid #AAAAAA}}
+{{legend2|#FFFFCC|Draw|border=1px solid #AAAAAA}}
+{{legend2|#FFCCCC|Loss|border=1px solid #AAAAAA}}
+<!--{{legend2|#CCCCCC|Postponed|border=1px solid #AAAAAA}}-->
+
+==== Third qualifying round ====
+{{Main|2023–24 UEFA Europa League#Third qualifying round}}
+{{Football box collapsible
+|round = First leg
+|date = 10 August 2023
+|time = 22:00 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos {{fbaicon|GRE}} 
+|score = 1–0
+|report = https://www.uefa.com/uefaeuropaleague/match/2038923--olympiacos-vs-genk/
+|team2 = {{fbaicon|BEL}} [[K.R.C. Genk|Genk]]
+|goals1 = 
+*[[Kostas Fortounis|Fortounis]] {{goal|1|}}
+*[[Vicente Iborra|Iborra]] {{yel|3}}
+*[[Quini (footballer, born 1989)|Quini]] {{yel|38}}
+*[[Sotiris Alexandropoulos|Alexandropoulos]] {{yel|90+10}}
+|goals2 = 
+*[[Matías Galarza (Argentine footballer)|Galarza]] {{yel|3}}
+*[[Christopher Bonsu Baah|Bonsu Baah]] {{yel|90+10}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]], Greece
+|attendance = 24,123
+|referee = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|result = W
+}}
+{{Football box collapsible
+|round = Second leg
+|date = 17 August 2023
+|time = 21:00 [[Eastern European Summer Time|EEST]]
+|team1 = [[K.R.C. Genk|Genk]] {{fbaicon|BEL}} 
+|score = 1–1
+|aggregatescore = 1–2
+|report = https://www.uefa.com/uefaeuropaleague/match/2038930--genk-vs-olympiacos/
+|team2 = {{fbaicon|GRE}} Olympiacos
+|goals1 = 
+*[[Joseph Paintsil|Paintsil]] {{goal|30|pen.}}, {{sentoff|0|65}}
+*[[Alieu Fadera|Fadera]] {{yel|56}}
+|goals2 = 
+*[[Georgios Masouras|Masouras]] {{yel|45}}
+*[[Rodinei]] {{sentoff|2|54|90+10}}
+*[[Mady Camara|Camara]] {{yel|56}}
+*[[Quini (footballer, born 1989)|Quini]] {{yel|65}}
+*[[Kostas Fortounis|Fortounis]] {{yel|78}}
+*[[Pep Biel|Biel]] {{yel|83}}
+*[[Nicolás Freire|Freire]] {{yel|90}}
+*[[Sotiris Alexandropoulos|Alexandropoulos]] {{goal|90+6}}
+|stadium = [[Cegeka Arena]] 
+|location = [[Genk]], Belgium
+|attendance = 11,998
+|referee = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|result = D
+}}
+
+==== Play-off round ====
+{{Main|2023–24 UEFA Europa League#Play-off round}}
+{{Football box collapsible
+|round = First leg
+|date = 24 August 2023
+|time =  22:00 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos {{fbaicon|GRE}} 
+|score = 3–1
+|report = https://www.uefa.com/uefaeuropaleague/match/2039024--olympiacos-vs-cukaricki/
+|team2 = {{fbaicon|SRB}} [[FK Čukarički|Čukarički]] 
+|goals1 = 
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|3||40|}}
+*[[Kostas Fortounis|Fortounis]] {{goal|16|}}
+*[[Panagiotis Retsos|Retsos]] {{yel|66}}
+*[[Quini (footballer, born 1989)|Quini]] {{yel|85}}
+|goals2 = 
+*[[Bojica Niksevic|Niksevic]] {{yel|61}}
+*[[Igor Miladinovic (footballer born 2003)|Miladinovic]] {{goal|90+3|}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]], Greece
+|attendance = 24,332
+|referee = [[Donatas Rumšas]] ([[Lithuanian Football Federation|Lithuania]])
+|result = W
+}}
+{{Football box collapsible
+|round = Second leg
+|date = 31 August 2023
+|time = 21:00 [[Eastern European Summer Time|EEST]]
+|team1 = [[FK Čukarički|Čukarički]]  {{fbaicon|SRB}} 
+|score = 0–3
+|aggregatescore = 1–6
+|report = https://www.uefa.com/uefaeuropaleague/match/2039034--cukaricki-vs-olympiacos/
+|team2 = {{fbaicon|GRE}} Olympiacos
+|goals1 = 
+*[[Uros Drezgic|Drezgic]] {{yel|3}}
+|goals2 = 
+*[[Georgios Masouras|Masouras]] {{goal|34}} 
+*[[Pep Biel|Biel]] {{goal|45+1}}
+*[[Panagiotis Retsos|Retsos]] {{goal|53}}
+|stadium = [[Dubočica Stadium]]
+|location = [[Leskovac]], Serbia
+|attendance = 6,812
+|referee = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|result = W
+}}
+
+====Group stage====
+{{main|1=2023–24 UEFA Europa League group stage|l1=2023–24 UEFA Europa League group stage}}
+
+{{2023–24 UEFA Europa League group tables|Group A|show_matches=yes|showteam=OLY}}
+
+{{Football box collapsible
+|round = 1
+|date = 21 September 2023
+|time = 22:00 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos {{fbaicon|GRE}}
+|score = 2–3
+|report = https://www.uefa.com/uefaeuropaleague/match/2039203--olympiacos-vs-freiburg/
+|team2 = {{fbaicon|GER}} [[SC Freiburg]]
+|goals1 =
+*[[Ayoub El Kaabi|El Kaabi]] {{yel|35}}, {{goal|40||74}}
+*[[Daniel Podence|Podence]] {{yel|85}}
+|goals2=
+*[[Roland Sallai|Sallai]] {{goal|9}}
+*[[Lucas Höler|Höler]] {{yel|25}}
+*[[Vincenzo Grifo|Grifo]] {{goal|45+7|pen.}}
+*[[Kenneth Schmidt|Schmidt]] {{yel|52}}
+*[[Roland Sallai|Sallai]] {{yel|68}}
+*[[Maximilian Philipp|Philipp]] {{goal|86}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]], Greece
+|attendance = 30,056
+|referee = [[Allard Lindhout]] ([[Royal Dutch Football Association|Netherlands]])
+|result = L
+}}
+{{Football box collapsible
+|round = 2
+|date = 5 October 2023
+|time = 19:45 [[Eastern European Summer Time|EEST]]
+|team1 = [[FK TSC|TSC]] {{fbaicon|SRB}}
+|score = 2–2
+|report = https://www.uefa.com/uefaeuropaleague/match/2039211--tsc-backa-topola-vs-olympiacos/
+|team2 = {{fbaicon|GRE}} Olympiacos 
+|goals1 = 
+*[[Ifet Đakovac|Đakovac]] {{goal|63}}
+*[[Miloš Pantović (footballer, born 2002)|Pantović]] {{goal|90}}, {{yel|90+3}}
+|goals2 = 
+*[[Georgios Masouras|Masouras]] {{goal|16}}
+*[[Daniel Podence|Podence]] {{goal|57}}
+*[[Andreas Ntoi|Ntoi]] {{sentoff|0|71}}
+*[[Alexandros Paschalakis|Paschalakis]] {{yel|85}}
+|stadium = [[TSC Arena]]
+|location = [[Bačka Topola]], Serbia
+|attendance = 3,778
+|referee = [[Benoît Bastien]] ([[French Football Federation|FRA]])
+|result = D
+}}
+{{Football box collapsible
+|round = 3
+|date = 26 October 2023
+|time = 19:45 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos {{fbaicon|GRE}}
+|score = 2–1
+|report = https://www.uefa.com/uefaeuropaleague/match/2039226--olympiacos-vs-west-ham/
+|team2 = {{fbaicon|ENG}} [[West Ham United F.C.|West Ham United]]
+|goals1 = 
+*[[Kostas Fortounis|Fortounis]] {{goal|33}}
+*[[Rodinei]] {{goal|45+1}}
+*[[Panagiotis Retsos|Retsos]] {{yel|47}}
+*[[Sotiris Alexandropoulos|Alexandropoulos]] {{yel|65}}
+*[[Mady Camara|Camara]] {{yel|82}}
+*[[Georgios Masouras|Masouras]] {{yel|90+3}}
+|goals2 = 
+*[[Lucas Paquetá|Paquetá]] {{yel|64}}, {{goal|87}}
+*[[Emerson Palmieri|Emerson]] {{yel|66}}
+*[[Michail Antonio|Antonio]] {{yel|76}}
+*[[Angelo Ogbonna|Ogbonna]] {{yel|88}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]], Greece
+|attendance = 30,623
+|referee = [[Andris Treimanis]] ([[Latvian Football Federation|Latvia]])
+|result = W
+}}
+{{Football box collapsible
+|round = 4
+|date = 9 November 2023
+|time = 22:00 [[Eastern European Time|EET]]
+|team1 = [[West Ham United F.C.|West Ham United]] {{fbaicon|ENG}}
+|score = 1–0
+|report = https://www.uefa.com/uefaeuropaleague/match/2039251--west-ham-vs-olympiacos/
+|team2 = {{fbaicon|GRE}} Olympiacos 
+|goals1 = 
+*[[Edson Álvarez|Álvarez]] {{yel|19}}
+*[[Mohammed Kudus|Kudus]] {{yel|28}}
+*[[Lucas Paquetá|Paquetá]] {{goal|73}}
+*[[Jarrod Bowen|Bowen]] {{yel|90+4}}
+|goals2 = 
+*[[Daniel Podence|Podence]] {{yel|38}}
+*[[Jackson Porozo|Porozo]] {{yel|83}}
+*[[Kostas Fortounis|Fortounis]] {{yel|90+2}}
+*[[Mady Camara|Camara]] {{yel|90+4}}
+|stadium = [[London Stadium]]
+|location = [[London]], England
+|attendance = 55,811
+|referee = [[Matej Jug]] ([[Football Association of Slovenia|Slovenia]])
+|result = L
+}}
+{{Football box collapsible
+|round = 5
+|date = 30 November 2023
+|time = 19:45 [[Eastern European Time|EET]]
+|team1 = [[SC Freiburg]] {{fbaicon|GER}}
+|score = 5–0
+|report = https://www.uefa.com/uefaeuropaleague/match/2039258--freiburg-vs-olympiacos/
+|team2 = {{fbaicon|GRE}} Olympiacos 
+|goals1 = 
+*[[Michael Gregoritsch|Gregoritsch]] {{goal|3||8||36}}
+*[[Kiliann Sildillia|Sildillia]] {{goal|42}}
+*[[Ritsu Dōan|Dōan]] {{goal|77}}
+|goals2 = 
+*[[Santiago Hezze|Hezze]] {{yel|35}}
+*[[Panagiotis Retsos|Retsos]] {{yel|57}}
+*[[Vicente Iborra|Iborra]] {{yel|83}}
+|stadium = [[Europa-Park Stadion]]
+|location = [[Freiburg im Breisgau|Freiburg]], Germany
+|attendance = 34,000
+|referee = [[Irfan Peljto]] ([[Football Association of Bosnia and Herzegovina|Bosnia&nbsp;and&nbsp;Herzegovina]])
+|result = L
+}}
+{{Football box collapsible
+|round = 6
+|date = 14 December 2023
+|time = 22:00 [[Eastern European Time|EET]]
+|team1 = Olympiacos {{fbaicon|GRE}}
+|score = 5–2
+|report = https://www.uefa.com/uefaeuropaleague/match/2039283--olympiacos-vs-tsc-backa-topola/
+|team2 = {{fbaicon|SRB}} [[FK TSC|TSC]]
+|goals1 = 
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|21}}
+*[[Daniel Podence|Podence]] {{goal|40||42}}
+*[[Veljko Ilić|Ilić]] {{goal|46|o.g.}}
+*[[Youssef El-Arabi|El-Arabi]] {{goal|68}}
+|goals2 = 
+*[[Nikola Kuveljić|Kuveljić]] {{sentoff|2|30|60}}
+*[[Ifet Đakovac|Đakovac]] {{goal|48}}
+*[[Aleksandar Ćirković|Ćirković]] {{goal|61}}
+*[[Bence Sós|Sós]] {{yel|76}}
+*[[Vukašin Krstić|Krstić]] {{yel|81}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]], Greece
+|attendance = 20
+|referee = [[Morten Krogh (referee)|Morten Krogh]] ([[Danish Football Association|Denmark]])
+|result = W
+}}
+
+=== UEFA Europa Conference League ===
+{{Main|2023–24 UEFA Europa Conference League}}
+{{legend2|#CCFFCC|Win|border=1px solid #AAAAAA}}
+{{legend2|#FFFFCC|Draw|border=1px solid #AAAAAA}}
+{{legend2|#FFCCCC|Loss|border=1px solid #AAAAAA}}
+<!--{{legend2|#CCCCCC|Postponed|border=1px solid #AAAAAA}}-->
+
+====Knockout phase====
+{{Main|2023–24 UEFA Europa Conference League knockout phase}}
+=====Knockout round play-offs=====
+{{Football box collapsible
+|round = First leg
+|date = 15 February 2024
+|time = 19:45 [[Eastern European Time|EET]]
+|team1 = Olympiacos {{fbaicon|GRE}}
+|score = 1–0
+|report = https://www.uefa.com/uefaeuropaconferenceleague/match/2039950/
+|team2 = {{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]] 
+|goals1 = 
+*[[Sotiris Alexandropoulos|Alexandropoulos]] {{yel|51}}
+*[[David Carmo|Carmo]] {{yel|61}}
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|83}}
+|goals2 = 
+*[[Cebrail Makreckis|Makreckis]] {{yel|37}}
+*[[Henry Wingo|Wingo]] {{yel|77}}
+*[[Mohamed Ali Ben Romdhane|Ben Romdhane]] {{yel|90+3}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]], Greece
+|attendance = 30,300<ref>{{UEFA match attendance|2039950|Olympiacos vs. Ferencváros|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|result = W
+}}
+{{Football box collapsible
+|round = Second leg
+|date = 22 February 2024
+|time = 22:00 [[Eastern European Time|EET]]
+|team1 = [[Ferencvárosi TC|Ferencváros]] {{fbaicon|HUN}}
+|score = 0–1
+|aggregatescore = 0–2
+|report = https://www.uefa.com/uefaeuropaconferenceleague/match/2039958/
+|team2 = {{fbaicon|GRE}} Olympiacos
+|goals1 = 
+*[[Barnabás Varga|B. Varga]] {{yel|42}}
+*[[Mohammad Abu Fani|Abu Fani]] {{yel|87}}
+|goals2 =
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|45|pen.}}
+|stadium = [[Ferencváros Stadion]]
+|location = [[Budapest]], Hungary
+|attendance = 21,057<ref>{{UEFA match attendance|2039958|Ferencváros vs. Olympiacos|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee = [[Clément Turpin]] ([[French Football Federation|France]])
+|result = W
+}}
+
+=====Round of 16=====
+{{Football box collapsible
+|round = First leg
+|date = 7 March 2024
+|time = 19:45 [[Eastern European Time|EET]]
+|team1 = Olympiacos {{fbaicon|GRE}}
+|score = 1–4
+|report = https://www.uefa.com/uefaeuropaconferenceleague/match/2040301/
+|team2 = {{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]
+|goals1 = 
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|13}}
+**[[Vicente Iborra|Iborra]] {{yel|90+3}}
+|goals2 = 
+*[[Eran Zahavi|Zahavi]] {{goal|4||30}}
+*[[Ido Shahar|Shahar]] {{goal|9}}, {{yel|38}}
+*[[Gabi Kanichowsky|Kanichowsky]] {{yel|20}}
+*[[Roi Mishpati|Mishpati]] {{yel|57}}
+*[[Dor Peretz|Peretz]] {{goal|74}}
+*[[Roy Revivo|Revivo]] {{yel|84}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]], Greece
+|attendance = 31,054<ref>{{UEFA match attendance|2040301|Olympiacos vs. Maccabi Tel Aviv|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee = [[Craig Pawson]] ([[The Football Association|England]])
+|result = L
+}}
+{{Football box collapsible
+|round = Second leg
+|date = 14 March 2024
+|time = 22:00 [[Eastern European Time|EET]]
+|team1 = [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]] {{fbaicon|ISR}}
+|score = 1–6
+|aet = yes
+|aggregatescore = 5–7
+|report = https://www.uefa.com/uefaeuropaconferenceleague/match/2040309
+|team2 = {{fbaicon|GRE}} Olympiacos
+|goals1 = 
+*[[Eran Zahavi|Zahavi]] {{goal|57|pen.}}
+*[[Osher Davida|Davida]] {{yel|70}}
+*[[Ofir Davidzada|Davidzada]] {{yel|97}}
+|goals2 = 
+*[[Daniel Podence|Podence]] {{goal|10}}, {{yel|97}}
+*[[Kostas Fortounis|Fortounis]] {{goal|36}}, {{yel|82}}
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|45+3||65}}
+*[[Stevan Jovetić|Jovetić]] {{goal|93}}
+*[[Youssef El-Arabi|El-Arabi]] {{goal|103}}
+|stadium = [[TSC Arena]]
+|location = [[Bačka Topola]], Serbia{{efn|group=note|name=Maccabi Tel Aviv|Due to the [[Gaza war]], Maccabi Tel Aviv played their home match at a neutral venue.{{fact|date=March 2024}} }}
+|attendance = 370<ref>{{UEFA match attendance|2040309|Maccabi Tel Aviv vs. Olympiacos|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee = [[Maurizio Mariani]] ([[Italian Football Federation|Italy]])
+|result = W
+}}
+
+=====Quarter-finals=====
+[[File:2023–24 UEFA Europa Conference League Quarter-Final game Fenerbahçe - Olympiacos FC penalty shootout.jpg|thumb|center|Before the Fenerbahçe - Olympiacos FC penalty shootouts]]
+{{Football box collapsible
+|round = First leg
+|date = 11 April 2024
+|time = 19:45 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos {{fbaicon|GRE}}
+|score = 3–2
+|report = https://www.uefa.com/uefaeuropaconferenceleague/match/2040505/
+|team2 = {{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|goals1 = 
+*[[Kostas Fortounis|Fortounis]] {{goal|8}}
+*[[Stevan Jovetić|Jovetić]] {{goal|32}}
+*[[Chiquinho (footballer, born 1995)|Chiquinho]] {{goal|57}}
+*[[Panagiotis Retsos|Retsos]] {{yel|67}}
+*[[Georgios Masouras|Masouras]] {{yel|78}}
+|goals2 = 
+*[[İrfan Kahveci|Kahveci]] {{yel|22}}, {{goal|74}}
+*[[Dušan Tadić|Tadić]] {{goal|68|pen.}}
+*[[Fred (footballer, born 1993)|Fred]] {{yel|73}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]], Greece
+|attendance = 32,000<ref>{{UEFA match attendance|2040505|Olympiacos vs. Fenerbahçe|date=11 April 2024|access-date=11 April 2024}}</ref>
+|referee = [[Sandro Schärer]] ([[Swiss Football Association|Switzerland]])
+|result = W
+}}
+{{Football box collapsible
+|round = Second leg
+|date = 18 April 2024
+|time = 22:00 [[Eastern European Summer Time|EEST]]
+|team1 = [[Fenerbahçe S.K. (football)|Fenerbahçe]] {{fbaicon|TUR}}
+|score      = 1–0
+|aet        = yes
+|aggregatescore = 3–3
+|report = https://www.uefa.com/uefaeuropaconferenceleague/match/2040509/
+|team2 = {{fbaicon|GRE}} Olympiacos
+|goals1 = 
+*[[İrfan Kahveci|Kahveci]] {{goal|11}}
+[[Sebastian Szymański|Szymański]] {{yel|94}}
+|goals2 = 
+*[[Francisco Ortega (footballer, born 1999)|Ortega]] {{yel|36}}
+*[[Daniel Podence|Podence]] {{yel|60}}
+*[[Konstantinos Tzolakis|Tzolakis]] {{yel|60}}
+*[[Andreas Ntoi|Ntoi]] {{sentoff|2|72|120+4}}
+*[[Georgios Masouras|Masouras]] {{yel|90+4}}
+*[[Santiago Hezze|Hezze]] {{yel|112}}
+|penalties1 = 
+*[[Dušan Tadić|Tadić]] {{penmiss}}
+*[[Michy Batshuayi|Batshuayi]] {{pengoal}}
+*[[Cengiz Ünder|Ünder]] {{penmiss}}
+*[[Alexander Djiku|Djiku]] {{pengoal}}
+*[[Leonardo Bonucci|Bonucci]] {{penmiss}}
+|penaltyscore = 2–3
+|penalties2 = 
+*{{pengoal}} [[Ayoub El Kaabi|El Kaabi]]
+*{{penmiss}} [[Youssef El-Arabi|El-Arabi]]
+*{{pengoal}} [[André Horta|Horta]]
+*{{pengoal}} [[Georgios Masouras|Masouras]]
+*{{penmiss}} [[Rodinei]]
+|stadium = [[Şükrü Saracoğlu Stadium]]
+|location = [[Istanbul]], Turkey
+|attendance = 44,040<ref>{{UEFA match attendance|2040509|Fenerbahçe vs. Olympiacos|date=18 April 2024|access-date=18 April 2024}}</ref>
+|referee = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|result = L
+}}
+
+=====Semi-finals=====
+{{Football box collapsible
+|round = First leg
+|date = 2 May 2024
+|time = 22:00 [[Eastern European Summer Time|EEST]]
+|team1 = [[Aston Villa F.C.|Aston Villa]] {{fbaicon|ENG}}
+|score = 2–4
+|report = https://www.uefa.com/uefaeuropaconferenceleague/match/2040512/
+|team2 = {{fbaicon|GRE}} Olympiacos
+|goals1 = 
+*[[Ollie Watkins|Watkins]] {{goal|45+1}}
+*[[Moussa Diaby|Diaby]] {{goal|52}}, {{yel|83}}
+*[[Douglas Luiz]] {{penmiss}} {{small|84'}}
+| goals2     =
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|16||29||56|pen.|}}
+*[[Santiago Hezze|Hezze]] {{goal|67}}
+*[[Kostas Fortounis|Fortounis]] {{yel|83}}
+|stadium = [[Villa Park]]
+|location = [[Birmingham]], England
+|attendance = 41,220
+|referee = [[Marco Guida]] ([[Italian Football Federation|Italy]])
+|result = W
+}}
+{{Football box collapsible
+|round = Second leg
+|date = 9 May 2024
+|time = 22:00 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos {{fbaicon|GRE}}
+|score = 2–0
+|aggregatescore = 6–2
+|report = https://www.uefa.com/uefaeuropaconferenceleague/match/2040514--olympiacos-vs-aston-villa/
+|team2 = {{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|goals1 = 
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|10||78}}
+*[[Rodinei]] {{yel|30}}
+*[[Daniel Podence|Podence]] {{yel|53}}
+*[[Quini (footballer, born 1989)|Quini]] {{yel|67}}
+|goals2 = 
+*[[Douglas Luiz]] {{yel|45+5}}
+*[[Tim Iroegbunam|Iroegbunam]] {{yel|73}}
+*[[Jhon Durán|Durán]] {{yel|89}}
+|stadium = [[Karaiskakis Stadium]]
+|location = [[Piraeus]], Greece
+|attendance = 33,848
+|referee = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|result = W
+}}
+
+===Final===
+{{Football box collapsible
+|round = [[2024 UEFA Europa Conference League final|Final]]
+|date = 29 May 2024
+|time = 22:00 [[Eastern European Summer Time|EEST]]
+|team1 = Olympiacos {{fbaicon|GRE}} 
+|score = 1–0 
+|aet   = yes
+|report = https://www.uefa.com/uefaeuropaconferenceleague/match/2039972--olympiacos-vs-fiorentina/
+|team2 = {{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|goals1 = 
+*[[Daniel Podence|Podence]] {{yel|28}}
+*[[Stevan Jovetić|Jovetić]] {{yel|94}}
+*[[Alexandros Paschalakis]] {{yel|95}}
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|116}}, {{yel|117}}
+|goals2 =
+*[[Lucas Martínez Quarta|Quarta]] {{yel|42}}
+*[[Christian Kouamé|Kouamé]] {{yel|79}}
+*[[Cristiano Biraghi|Biraghi]] {{yel|99}}
+|stadium = [[Agia Sophia Stadium]]
+|location = [[Athens]], Greece
+|attendance = 26,842
+|referee = [[Artur Soares Dias]] ([[Portuguese Football Federation|Portugal]])
+|result = W
+}}
+
+== Squad statistics ==
+
+=== Appearances ===
+
+{{updated|30 May 2024}}
+
+{| class="wikitable sortable" style="text-align:center"
+!style="text-align:center;" rowspan="2"|No.
+!style="text-align:center;" rowspan="2"|Pos.
+!style="text-align:center;" rowspan="2"|Nat.
+!style="text-align:center; width:200px;" rowspan="2"|Name
+!style="text-align:center; width:100px;"|Super League Greece 
+!style="text-align:center; width:100px;"|Greek Cup
+!style="text-align:center; width:100px;"|UEFA Europa League
+!style="text-align:center; width:100px;"|UEFA Europa Conference League
+!style="text-align:center; width:100px;"|Total
+|-
+!style="text-align:center;|Apps
+!style="text-align:center;|Apps
+!style="text-align:center;|Apps
+!style="text-align:center;|Apps
+!style="text-align:center;|Apps
+|-
+|-
+|23
+|DF
+|{{flagicon|Brazil}}
+|align=left|[[Rodinei]]
+||29(1)||2||9||9||'''49(1)'''
+|-
+|32
+|MF
+|{{flagicon|ARG}}
+|align=left|[[Santiago Hezze]]
+||28(3)||2||7(1)||9||'''46(4)'''
+|-
+|45
+|DF
+|{{flagicon|GRE}}
+|align=left|[[Panagiotis Retsos]]
+||26(1)||1||10||7||'''44(1)'''
+|-
+|7
+|MF
+|{{flagicon|GRE}}
+|align=left|[[Kostas Fortounis]]
+||22(6)||1(1)||10||9||'''42(7)'''
+|-
+|1
+|GK
+|{{flagicon|GRE}}
+|align=left|[[Alexandros Paschalakis]]
+||26||2||10||3||'''41'''
+|-
+|9
+|FW
+|{{flagicon|Morocco}}
+|align=left|[[Ayoub El Kaabi]]
+||22(9)||0||8(2)||9||'''39(11)'''
+|-
+|19
+|MF
+|{{flagicon|GRE}}
+|align=left|[[Georgios Masouras]]
+||25(7)||2||7(3)||2(6)||'''36(16)'''
+|-
+|3
+|DF
+|{{flagicon|ARG}}
+|align=left|[[Francisco Ortega (footballer, born 1999)|Francisco Ortega]]
+||20(3)||2||5||8||'''35(3)'''
+|-
+|56
+|MF
+|{{flagicon|Portugal}}
+|align=left|[[Daniel Podence]]
+||22(9)||0(2)||5(1)||7(1)||'''34(13)'''
+|-
+|4
+|MF
+|{{flagicon|Guinea}}
+|align=left|[[Mady Camara]]
+||16(1)||1(1)||10||0||'''27(2)'''
+|-
+|74
+|DF
+|{{flagicon|GRE}}
+|align=left|[[Andreas Ntoi]]
+||16(3)||2||3(2)||2||'''23(5)'''
+|-
+|18
+|DF
+|{{flagicon|Spain}}
+|align=left|[[Quini (footballer, born 1989)|Quini]]
+||15(6)||0(1)||4(3)||1(3)||'''20(13)'''
+|-
+|6
+|MF
+|{{flagicon|POR}}
+|align=left|[[Chiquinho (footballer, born 1995)|Chiquinho]]
+||12(4)||0||0||8||'''20(4)'''
+|-
+|16
+|DF
+|{{flagicon|Angola}}
+|align=left|[[David Carmo]]
+||11||0||0||9||'''20'''
+|-
+|88
+|GK
+|{{flagicon|GRE}}
+|align=left|[[Konstantinos Tzolakis]]
+||10||0||0||6||'''16'''
+|-
+|15
+|MF
+|{{flagicon|GRE}}
+|align=left|[[Sotiris Alexandropoulos]]
+||8(11)||2||3(6)||1||'''14(17)'''
+|-
+|5
+|MF
+|{{flagicon|POR}}
+|align=left|[[André Horta]]
+||11(1)||0||0||3(6)||'''14(7)'''
+|-
+|29
+|FW
+|{{flagicon|ESP}}
+|align=left|[[Fran Navarro]]
+||11(5)||2||0||0||'''13(5)'''
+|-
+|8
+|MF
+|{{flagicon|Spain}}
+|align=left|[[Vicente Iborra]]
+||5(10)||0(1)||3(2)||3(6)||'''11(19)'''
+|-
+|41
+|DF
+|{{flagicon|FRA}}
+|align=left|[[Giulian Biancone]]
+||9(2)||1||0||0||'''10(2)'''
+|-
+|22
+|FW
+|{{flagicon|Montenegro}}
+|align=left|[[Stevan Jovetic]]
+||6(15)||0(2)||1(3)||2(5)||'''9(25)'''
+|-
+|20
+|MF
+|{{flagicon|POR}}
+|align=left|[[João Carvalho]]
+||5(14)||1(1)||2(3)||1(2)||'''9(20)'''
+|-
+|21
+|MF
+|{{flagicon|Spain}}
+|align=left|[[Pep Biel]]
+||6(7)||0||3(4)||0||'''9(11)'''
+|-
+|27
+|DF
+|{{flagicon|ENG}}
+|align=left|[[Omar Richards]]
+||7(3)||1||0(1)||0(2)||'''8(6)'''
+|-
+|16
+|DF
+|{{flagicon|Argentina}}
+|align=left|[[Nicolás Freire]]
+||3(1)||0||5||0||'''8(1)'''
+|-
+|10
+|MF
+|{{flagicon|POR}}
+|align=left|[[Gelson Martins]]
+||6(8)||0(1)||0||0||'''6(9)'''
+|-
+|25
+|DF
+|{{flagicon|Ecuador}}
+|align=left|[[Jackson Porozo]]
+||2(2)||0||2(3)||0||'''4(5)'''
+|-
+|98
+|MF
+|{{flagicon|Norway}}
+|align=left|[[Ola Solbakken]]
+||4(1)||0||0(3)||0||'''4(4)'''
+|-
+|10
+|MF
+|{{flagicon|BRA}}
+|align=left|[[Gustavo Scarpa]]
+||3(4)||0||0(4)||0||'''3(8)'''
+|-
+|36
+|DF
+|{{flagicon|ENG}}
+|align=left|[[Nelson Abbey]]
+||3(1)||0||0||0||'''3(1)'''
+|-
+|11
+|FW
+|{{flagicon|Morocco}}
+|align=left|[[Youssef El-Arabi]]
+||1(12)||0||1(5)||0(6)||'''2(23)'''
+|-
+|14
+|DF
+|{{flagicon|POR}}
+|align=left|[[Rúben Vezo]]
+||2(3)||0||0||0||'''2(3)'''
+|-
+|17
+|MF
+|{{flagicon|GRE}}
+|align=left|[[Marios Vrousai]]
+||0||0(1)||2(2)||0||'''2(3)'''
+|-
+|17
+|MF
+|{{flagicon|Cape Verde}}
+|align=left|[[Jovane Cabral]]
+||2(2)||0||0||0||'''2(2)'''
+|-
+|77
+|MF
+|{{flagicon|Croatia}}
+|align=left|[[Ivan Brnić]]
+||1(3)||0||0||0||'''1(3)'''
+|-
+|65
+|DF
+|{{flagicon|GRE}}
+|align=left|[[Apostolos Apostolopoulos]]
+||1(1)||0||0||0(1)||'''1(2)'''
+|-
+|22
+|DF
+|{{flagicon|BRA}}
+|align=left|[[Ramon (footballer, born 2001)|Ramon]]
+||1||0||0||0||'''1'''
+|-
+|}
+
+=== Goalscorers & Assists ===
+
+{{updated|30 May 2024}}
+
+{| class="wikitable sortable" style="text-align:center"
+!style="text-align:center;" rowspan="2"; |No.
+!style="text-align:center;" rowspan="2"; |Pos.
+!style="text-align:center;" rowspan="2"; |Nat.
+!style="text-align:center; width:400px;" rowspan="2"; |Name
+!style="text-align:center; width:100px;" colspan="2"|Super League Greece 
+!style="text-align:center; width:100px;" colspan="2"|Greek Cup
+!style="text-align:center; width:100px;" colspan="2"|Europa League
+!style="text-align:center; width:100px;" colspan="2"|Conference League
+!style="text-align:center; width:100px;" colspan="3"|Total
+|-
+!style="text-align:center;|G
+!style="text-align:center;|A
+!style="text-align:center;|G
+!style="text-align:center;|A
+!style="text-align:center;|G
+!style="text-align:center;|A
+!style="text-align:center;|G
+!style="text-align:center;|A
+!style="text-align:center;|Goals
+!style="text-align:center;|Assists
+!style="text-align:center;|G+A
+|-
+|9
+|FW
+|{{flagicon|Morocco}}
+|align=left|[[Ayoub El Kaabi]]
+||17||2||0||0||5||0||11||1||'''33'''||'''3'''||'''36'''
+|-
+|56
+|MF
+|{{flagicon|POR}}
+| align="left" |[[Daniel Podence]]
+||11||8||0||0||3||1||1||4||'''15'''||'''13'''||'''28'''
+|-
+|7
+|MF
+|{{flagicon|GRE}}
+|align=left|[[Kostas Fortounis]]
+||6||9||0||0||3||7||2||3||'''11'''||'''19'''||'''30'''
+|-
+|19
+|MF
+|{{flagicon|GRE}}
+| align="left" |[[Georgios Masouras]]
+||7||6||0||0||2||0||0||1||'''9'''||'''7'''||'''16'''
+|-
+|22
+|FW
+|{{flagicon|Montenegro}}
+|align=left|[[Stevan Jovetic]]
+||6||4||0||0||0||0||2||0||'''8'''||'''4'''||'''12'''
+|-
+|11
+|FW
+|{{flagicon|Morocco}}
+|align=left|[[Youssef El Arabi]]
+||4||1||0||0||1||0||1||0||'''6'''||'''1'''||'''7'''
+|-
+|29
+|FW
+|{{flagicon|ESP}}
+|align=left|[[Fran Navarro]]
+||5||1||0||0||0||0||0||0||'''5'''||'''1'''||'''6'''
+|-
+|23
+|DF
+|{{flagicon|BRA}}
+|align=left|[[Rodinei]]
+||2||3||0||0||1||2||0||1||'''3'''||'''6'''||'''9'''
+|-
+|15
+|MF
+|{{flagicon|GRE}}
+|align=left|[[Sotiris Alexandropoulos]]
+||1||0||1||0||1||0||0||0||'''3'''||'''0'''||'''3'''
+|-
+|21
+|MF
+|{{flagicon|ESP}}
+|align=left|[[Pep Biel]]
+||1||3||0||0||1||1||0||0||'''2'''||'''4'''||'''6'''
+|-
+|6
+|MF
+|{{flagicon|POR}}
+|align=left|[[Chiquinho (footballer, born 1995)|Chiquinho]]
+||1||2||0||0||0||0||1||1||'''2'''||'''3'''||'''5'''
+|-
+|10
+|MF
+|{{flagicon|POR}}
+|align=left|[[Gelson Martins]]
+||2||3||0||0||0||0||0||0||'''2'''||'''3'''||'''5'''
+|-
+|5
+|MF
+|{{flagicon|POR}}
+|align=left|[[André Horta]]
+||2||2||0||0||0||0||0||0||'''2'''||'''2'''||'''4'''
+|-
+|18
+|DF
+|{{flagicon|ESP}}
+|align=left|[[Quini (footballer, born 1989)|Quini]]
+||2||0||0||0||0||0||0||1||'''2'''||'''1'''||'''3'''
+|-
+|32
+|MF
+|{{flagicon|ARG}}
+|align=left|[[Santiago Hezze]]
+||0||1||0||0||0||1||1||1||'''1'''||'''3'''||'''4'''
+|-
+|45
+|DF
+|{{flagicon|GRE}}
+|align=left|[[Panagiotis Retsos]]
+||0||0||0||0||1||1||0||1||'''1'''||'''2'''||'''3'''
+|-
+|20
+|MF
+|{{flagicon|POR}}
+|align=left|[[João Carvalho]]
+||1||2||0||0||0||0||0||0||'''1'''||'''2'''||'''3'''
+|-
+|4
+|MF
+|{{flagicon|Guinea}}
+|align=left|[[Mady Camara]]
+||1||0||0||0||0||1||0||0||'''1'''||'''1'''||'''2'''
+|-
+|74
+|DF
+|{{flagicon|GRE}}
+|align=left|[[Andreas Ntoi]]
+||1||0||0||0||0||0||0||0||'''1'''||'''0'''||'''1'''
+|-
+|8
+|MF
+|{{flagicon|Spain}}
+|align=left|[[Vicente Iborra]]
+||1||0||0||0||0||0||0||0||'''1'''||'''0'''||'''1'''
+|-
+|3
+|DF
+|{{flagicon|ARG}}
+|align=left|[[Francisco Ortega (footballer, born 1999)|Francisco Ortega]]
+||0||3||0||0||0||0||0||1||'''0'''||'''4'''||'''4'''
+|-
+|88
+|GK
+|{{flagicon|GRE}}
+|align=left|[[Konstantinos Tzolakis]]
+||0||0||0||0||0||0||0||1||'''0'''||'''1'''||'''1'''
+|-
+|27
+|DF
+|{{flagicon|ENG}}
+|align=left|[[Omar Richards]]
+||0||1||0||0||0||0||0||0||'''0'''||'''1'''||'''1'''
+|-
+|17
+|MF
+|{{flagicon|GRE}}
+|align=left|[[Marios Vrousai]]
+||0||0||0||0||0||1||0||0||'''0'''||'''1'''||'''1'''
+|-
+|41
+|DF
+|{{flagicon|FRA}}
+| align="left" |[[Giulian Biancone]]
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|'''0'''
+|'''1'''
+|'''1'''
+|}
+
+'''Own Goals: 8'''
+
+==Individual awards==
+{| class="wikitable"
+|style="background-color: #eedd82" |'''Name'''
+|style="background-color: #eedd82" | '''Pos.'''
+|style="background-color: #eedd82" |  '''Award'''
+|-
+|{{flagicon|MAR}} [[Ayoub El Kaabi]]
+|[[Forward (association football)#Striker|Forward]]
+|
+*[[IFFHS]] CAF Best Top Goal Scorer
+*UEFA Europa Conference League Player of the Season
+*UEFA Europa Conference League Top scorer
+*UEFA Europa Conference League Final Man of the Match
+*UEFA Europa Conference League Team of the Season
+*UEFA Europa Conference League Goal of the Season
+*Olympiacos Player of the Season
+*Super League Greece Player of the Season
+*Super League Greece Best Foreign Player 
+*Super League Greece Team of the Season 
+*Super League Greece Player of the Month September 2023
+|-
+|{{flagicon|Portugal}} [[Daniel Podence]]
+|[[Midfielder#Winger|Winger]]
+|
+*UEFA Europa Conference League Team of the Season
+*Super League Greece Goal of the Season
+|-
+|{{flagicon|Greece}} [[Kostas Fortounis]]
+|[[Attacking midfielder]]
+|
+*UEFA Europa Conference League Team of the Season
+|-
+|{{flagicon|Angola}} [[David Carmo]]
+|[[Centre-back]]
+|
+*UEFA Europa Conference League Team of the Season
+|-
+|{{flagicon|BRA}} [[Rodinei]]
+|[[Right back]]
+|
+*Super League Greece Team of the Season
+|-
+|{{flagicon|POR}} 
+[[Chiquinho (footballer, born 1995)|Chiquinho]]
+|[[Central Midfielder]]
+|
+*Super League Greece Team of the Season
+|-
+|{{flagicon|Argentina}} [[Santiago Hezze]]
+|[[Defensive Midfielder]]
+|
+*Super League Greece Player of the Month April 2024
+|-
+| {{flagicon|GRE}} [[Georgios Masouras]]
+|[[Midfielder#Winger|Winger]]
+|
+*Super League Greece Player of the Month August 2023
+|-
+| {{flagicon|GRE}} [[Charalampos Kostoulas]]
+|[[Forward (association football)|Forward]]
+|
+*Super League Greece 2 Young Player of the Season 
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist|group=note}}{{Reflist|refs=
+<!-- <ref name="olympiacos_66713">http://www.olympiacos.org/en/article/66713/armando-mario-husillos-new-sports-director {{Bare URL inline|date=November 2021}}</ref> -->
+<!-- <ref name="olympiacos_66889">http://www.olympiacos.org/article/66889/arxizei-%C2%ABxtisimo%C2%BB-gia-ti-nea-sezon {{Bare URL inline|date=November 2021}}</ref> -->
+}}
+
+==External links==
+*{{Official website|http://www.olympiacos.org/}}
+
+{{Olympiacos F.C. seasons}}
+{{2023–24 in Greek football}}
+
+{{DEFAULTSORT:2023-24 Olympiacos F.C. Season}}
+[[Category:Olympiacos F.C. seasons]]
+[[Category:Greek football clubs 2023–24 season|Olympiacos]]
+[[Category:2023–24 UEFA Europa League participants seasons|Olympiacos]]
+[[Category:2023–24 UEFA Europa Conference League participants seasons|Olympiacos]]
+[[Category:UEFA Conference League winning seasons]]
